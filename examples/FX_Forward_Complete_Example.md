@@ -226,3 +226,33 @@ Future FX uncertainty → FX Forward → Locked FX rate, certainty today, real s
 ```
 
 This is the cleanest possible illustration of a "Forward" in the Forward/Swap/Option mental model that runs across every asset class in this curriculum ([Module 23](../docs/1-capital-markets/module-23-otc-forward-swap-option-deep-dive.md)) — one future exchange, at a rate fixed now.
+
+---
+
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Example
+
+Every abbreviation that appears in this example, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../docs/1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CLS** | Continuous Linked Settlement |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FX** | Foreign Exchange |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **MTM** | Mark-to-Market |
+| **NDF** | Non-Deliverable Forward |
+| **OTC** | Over-the-Counter |
+| **PV** | Present Value |
+| **PvP** | Payment versus Payment |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->

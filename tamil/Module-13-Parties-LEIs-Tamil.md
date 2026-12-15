@@ -323,3 +323,45 @@ Section 03 இதை வெளிப்படையா சொல்லுது:
 **7. ஏன்னா reference data (Section 07) — ஒரு LEI-ஓட ACTIVE/LAPSED நிலை உட்பட — எந்த trade-ஐயும் சாராம சுயாதீனமா மாறலாம் (ஆண்டு புதுப்பிப்பு, lapse, புது LOU-ன் கீழ மறுபதிவு); தன் சொந்த நிலையான, சுயாதீனமா தட்டச்சு செய்த நகலை வெச்சிருக்கற trade capture system-க்கு அந்த மாற்றத்தைப் பின்னாடி தெரிஞ்சுக்க எந்த mechanism-உம் இல்ல; ஒவ்வொரு முறையும் Golden Source-ஓட தற்போதைய record-ஐ தேடற system மட்டுமே இன்னிக்கான உண்மை நிலையை பெறும், நகல் முதல்ல உள்ளிடப்பட்ட நேரத்தின் உறைந்த snapshot-ஐ இல்ல.**
 
 Section 07-ஓட takeaway இதை Golden Source கட்டமைப்புக்கான மைய வாதமா ஆக்குது: உள்ளிட்ட நாளன்னிக்கான சரியான தன்மை, பின்னாடி சரியா இருக்கும்னு உத்தரவாதம் இல்ல, LEI lifecycle நிகழ்வுகள் (Section 07-08) சரியா ஒரு பழைய, உள்ளூர்ல நகல் எடுத்த reference data field அமைதியா தவறவிடும் வகை மாற்றம்.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CPMI** | Committee on Payments and Market Infrastructures |
+| **CSD** | Central Securities Depository |
+| **CVA** | Credit Valuation Adjustment |
+| **DTC** | Depository Trust Company |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FCA** | Financial Conduct Authority |
+| **GLEIF** | Global Legal Entity Identifier Foundation |
+| **ICE** | Intercontinental Exchange |
+| **IM** | Initial Margin |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IRS** | Interest Rate Swap |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **LOU** | Local Operating Unit |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTM** | Mark-to-Market |
+| **NSCC** | National Securities Clearing Corporation |
+| **OCC** | Options Clearing Corporation |
+| **OTC** | Over-the-Counter |
+| **SEC** | Securities and Exchange Commission |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+<!-- abbreviations-used:end -->

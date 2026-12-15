@@ -349,3 +349,42 @@ Section 08-ஓட takeaway இதை நேரடியா சொல்லுத
 **7. Bilateral custody-ல Bank Of Toronto-ஓட சொந்த systems collateral-ஐ value பண்ணி, haircuts பொருத்தி, Eligible Collateral விதிகளை சரிபார்த்து, substitutions-ஐ process பண்ணணும் — tri-party ஏற்பாட்டுக்கு பதிலா tri-party agent-உடன் (Euroclear, Clearstream, முதலியன) ஒரு DATA FEED integration தேவை; அது Bank Of Toronto சார்பா அந்த valuation/haircut/substitution logic எல்லாத்தையும் செய்யுது.**
 
 Section 04 இதை உறுதியா சொல்லுது: tri-party custody பயன்படுத்தும் firm ஒரு வெளி agent-ஓட systems-உடன் integrate ஆகி அதன் கணக்கீடுகளை நம்பணும்; bilateral custody அந்த valuation/haircut/Eligible-Collateral logic-ஐ உள்ளுக்குள்ளயே கட்டி பராமரிக்க கோருது — ரெண்டு வெறும் வேறு manual workflows இல்ல, ஒரே Section 03 பிரச்சனையை தீர்க்கும் உண்மையிலயே ரெண்டு வேறு technical architectures.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **AANA** | Average Aggregate Notional Amount |
+| **BCBS** | Basel Committee on Banking Supervision |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **CSDR** | Central Securities Depositories Regulation |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FX** | Foreign Exchange |
+| **HQLA** | High-Quality Liquid Assets |
+| **IM** | Initial Margin |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IPV** | Independent Price Verification |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **LCR** | Liquidity Coverage Ratio |
+| **LEI** | Legal Entity Identifier |
+| **MTA** | Minimum Transfer Amount |
+| **MTM** | Mark-to-Market |
+| **OTC** | Over-the-Counter |
+| **PFE** | Potential Future Exposure |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SIMM** | Standard Initial Margin Model (ISDA) |
+| **UMR** | Uncleared Margin Rules |
+| **VM** | Variation Margin |
+<!-- abbreviations-used:end -->

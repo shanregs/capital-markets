@@ -436,4 +436,41 @@ Section 9's diagram states this directly: economic hedging and formal hedge desi
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **ALM** | Asset-Liability Management |
+| **ASC** | Alberta Securities Commission (in accounting context: Accounting Standards Codification, e.g. ASC 820) |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **ESMA** | European Securities and Markets Authority |
+| **FASB** | Financial Accounting Standards Board |
+| **FX** | Foreign Exchange |
+| **IFRS** | International Financial Reporting Standards |
+| **IR** | Interest Rate |
+| **ISDA** | International Swaps and Derivatives Association |
+| **ISIN** | International Securities Identification Number |
+| **NFC** | Non-Financial Counterparty (EMIR; NFC+ / NFC- = above / below the clearing threshold) |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **S&P** | Standard & Poor's |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **WTI** | West Texas Intermediate |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

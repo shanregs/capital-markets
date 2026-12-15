@@ -575,3 +575,51 @@ Net = 997,260 - 997,260 = CAD 0
 ```
 
 ரெண்டு legs-உம் அந்த quarter-ஓட CORRA reset-ல இருந்து தனித்தனியா கணக்கிடப்படும் — CORRA இந்த quarter-ல எங்க இறங்கிச்சுங்கற தற்செயலால, netting step இந்தத் தடவை பூஜ்யம் தருது, அவ்வளவுதான். Trade நிக்கவோ, terminate ஆகவோ, processing-ஐ skip பண்ணவோ இல்ல; அடுத்த quarter-ஓட settlement, CORRA அடுத்து என்ன செய்யுதோ அதிலிருந்து முழுசா தனியா கணக்கிடப்படும். Net cash உண்மையிலயே நகரும்போது மட்டும் entry book பண்ற reporting system, இந்த period-ஓட settlement-ஐ பதிவு பண்ணாம சத்தமில்லாம தவறவிட்டுடும் — net பூஜ்யமா இருந்தாலும் ரெண்டு legs-ஐயும் net-ஐயும் எப்பவும் கணக்கிட்டு report பண்றதுதான் சரியான நடத்தை.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **ABS** | Asset-Backed Security |
+| **ADR** | American Depositary Receipt |
+| **ANNA** | Association of National Numbering Agencies |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDX** | Credit Default Swap Index (Markit CDX) |
+| **CFI** | Classification of Financial Instruments (ISO 10962) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CLO** | Collateralized Loan Obligation |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CP** | Commercial Paper |
+| **CPMI** | Committee on Payments and Market Infrastructures |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DSB** | Derivatives Service Bureau (ANNA-DSB) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **ETF** | Exchange-Traded Fund |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **GDR** | Global Depositary Receipt |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **ISIN** | International Securities Identification Number |
+| **ISO** | International Organization for Standardization |
+| **MBS** | Mortgage-Backed Security |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTM** | Mark-to-Market |
+| **NASDAQ** | National Association of Securities Dealers Automated Quotations |
+| **NDF** | Non-Deliverable Forward |
+| **OTC** | Over-the-Counter |
+| **S&P** | Standard & Poor's |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **TRS** | Total Return Swap |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->

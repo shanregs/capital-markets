@@ -472,4 +472,66 @@ Section 9a's table states the general rule directly: Canadian market infrastruct
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **AECO** | Alberta Energy Company (AECO-C hub) |
+| **ASC** | Alberta Securities Commission (in accounting context: Accounting Standards Codification, e.g. ASC 820) |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DMO** | Debt Management Office (UK) |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FCA** | Financial Conduct Authority |
+| **FCM** | Futures Commission Merchant |
+| **FX** | Foreign Exchange |
+| **HKEX** | Hong Kong Exchanges and Clearing |
+| **HKMA** | Hong Kong Monetary Authority |
+| **ICE** | Intercontinental Exchange |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **ISIN** | International Securities Identification Number |
+| **ISO** | International Organization for Standardization |
+| **LBMA** | London Bullion Market Association |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **LME** | London Metal Exchange |
+| **MI** | Multilateral Instrument (Canadian securities rule, e.g. MI 96-101) |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **NGX** | Natural Gas Exchange |
+| **OCC** | Options Clearing Corporation |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PvP** | Payment versus Payment |
+| **SEDOL** | Stock Exchange Daily Official List |
+| **SEF** | Swap Execution Facility |
+| **SFC** | Securities and Futures Commission (Hong Kong) |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SRO** | Self-Regulatory Organization |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **TR** | Trade Repository |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **WTI** | West Texas Intermediate |
+| **XAU** | Gold, one troy ounce (ISO 4217 commodity code) |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

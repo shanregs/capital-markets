@@ -680,4 +680,64 @@ This follows the Section 1 stage order directly: Trade Capture sets `NEW` (Sec 3
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **AECO** | Alberta Energy Company (AECO-C hub) |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CGB** | Ten-Year Government of Canada Bond Futures |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CLS** | Continuous Linked Settlement |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CNS** | Continuous Net Settlement |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSD** | Central Securities Depository |
+| **CSDR** | Central Securities Depositories Regulation |
+| **CTM** | Central Trade Manager (DTCC) |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **DvP** | Delivery versus Payment |
+| **EBS** | Electronic Broking Services |
+| **EMS** | Execution Management System |
+| **FIX** | Financial Information eXchange (protocol) |
+| **FpML** | Financial products Markup Language |
+| **FX** | Foreign Exchange |
+| **ICE** | Intercontinental Exchange |
+| **IM** | Initial Margin |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **ISIN** | International Securities Identification Number |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **LSEG** | London Stock Exchange Group |
+| **MTM** | Mark-to-Market |
+| **MX** | Montréal Exchange |
+| **NGX** | Natural Gas Exchange |
+| **OMS** | Order Management System |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PvP** | Payment versus Payment |
+| **SWIFT** | Society for Worldwide Interbank Financial Telecommunication |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **TIW** | Trade Information Warehouse |
+| **UMIR** | Universal Market Integrity Rules |
+| **UPI** | Unique Product Identifier |
+| **UTC** | Coordinated Universal Time |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **VaR** | Value at Risk |
+| **VM** | Variation Margin |
+| **YTM** | Yield to Maturity |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

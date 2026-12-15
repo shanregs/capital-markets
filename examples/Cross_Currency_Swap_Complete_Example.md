@@ -330,3 +330,32 @@ Cross-Currency Swap → CDS
 ```
 
 A fully worked CDS example — Reference Entity, Running Coupon, Upfront Payment, and a Credit Event payout — already exists in this same examples folder: see [Credit Default Swap (CDS) — Complete Example](./Credit_Default_Swap_CDS_Complete_Example.md). Everything from Sections 1 (Fixed vs Floating exchange mechanics), 9-10 (Valuation and MTM), and 16 (side-by-side comparison against a cash bond) in that lesson completes the same FRA → Cap → Floor → Collar → Swaption → Cross-Currency Swap → CDS progression this chain of lessons has been building toward.
+
+---
+
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Example
+
+Every abbreviation that appears in this example, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../docs/1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCS** | Cross-Currency Swap |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CLS** | Continuous Linked Settlement |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **LEI** | Legal Entity Identifier |
+| **MTM** | Mark-to-Market |
+| **PV** | Present Value |
+| **PvP** | Payment versus Payment |
+| **SOFR** | Secured Overnight Financing Rate |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->

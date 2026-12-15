@@ -478,3 +478,62 @@ Section 8-ஓட takeaway இதை module-ஓட தலைப்பு regulato
 **8. ஏன்னா LCH SwapClear (London) பல currencies-ல, CAD உட்பட, centrally-cleared interest rate swaps-க்கான ஆதிக்க உலகளாவிய CCP — Canadian banks CAD IRS-ஐ அங்க clearing members-ஆ அல்லது client clearing வழியா clear பண்றாங்க, எந்த domestic Canadian CCP-லயும் இல்ல. CDCC, இதற்கு மாறா, MX-listed CAD rate futures-ஐ (CGB, CORRA futures) domestic-ஆ clear பண்ணுது, ஏன்னா அந்த products Montreal Exchange, ஒரு Canadian venue-ல trade ஆகுது.**
 
 Section 9-ஓட takeaway இதை நேரடியா சொல்லுது: currency denomination-உம் clearing இடமும் சுயாதீன உண்மைகள் — CAD-denominated OTC swap-ஓட clearing, அந்த product family உலகளவுல பயன்படுத்தற CCP-யை (LCH SwapClear) பின்பற்றுது; exchange-listed CAD future-ஓட clearing அதன் listing venue-உடன் இணைந்த CCP-யை (MX-உடன் இணைந்த CDCC) பின்பற்றுது. "CAD-denominated அதனால Canadian CCP"ன்னு கருதற system OTC case-ஐ தலைகீழாக பெறும்.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **BAX** | Three-Month Canadian Bankers' Acceptance Futures |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDOR** | Canadian Dollar Offered Rate |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CGB** | Ten-Year Government of Canada Bond Futures |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DMO** | Debt Management Office (UK) |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FCA** | Financial Conduct Authority |
+| **FMI** | Financial Market Infrastructure |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **GTR** | Global Trade Repository (DTCC) |
+| **HKMA** | Hong Kong Monetary Authority |
+| **IBOR** | Interbank Offered Rate |
+| **ICE** | Intercontinental Exchange |
+| **IR** | Interest Rate |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **LIBOR** | London Interbank Offered Rate |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MX** | Montréal Exchange |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **RFR** | Risk-Free Rate |
+| **SDR** | Swap Data Repository |
+| **SEF** | Swap Execution Facility |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SOFR** | Secured Overnight Financing Rate |
+| **SONIA** | Sterling Overnight Index Average |
+| **SRO** | Self-Regulatory Organization |
+| **€STR** | Euro Short-Term Rate |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->

@@ -482,3 +482,54 @@ Section 8-ஓட table, EMIR cash bond-க்கு பொருந்தாத�
 **8. ரெண்டுக்கும் இல்ல — Section 4a/5 trade ஒரு plain cash Government of Canada bond purchase, அதனால CDSX வழியா மட்டும் settle ஆகுது; CDCC-யையும் (repo-குறிப்பானது) CSA MI 96-101-ஐயும் (OTC-derivative-குறிப்பானது) தொடாது. அதே bond repo-வில collateral-ஆ போடப்பட்டா, back-office பாதை CDCC-யோட repo-clearing service-க்கு மாறும் (repo அங்க route ஆகற அளவு standardized-ஆ இருந்தா), ஆனா CSA MI 96-101 *இன்னும்* பொருந்தாது — 2026-ல் Canada-ல EU/UK-ஓட SFTR போல தனி SFT reporting regime இல்ல.**
 
 Section 9-ஓட worked diagram இதை வெளிப்படையா சொல்லுது: அதே underlying bond, அது எந்த *contract வகைல* சுற்றப்பட்டிருக்குன்னு மட்டும் பொறுத்து, ரெண்டு வேற back-office பாதைகளைத் தருது (outright purchase-க்கு CDSX, repo-க்கு CDCC) — Section 3-ஓட security-vs-contract வேறுபாடு, இப்போ எந்த Canadian system உண்மையில trade-ஐ தொடுதுங்கற வரை முழுசா தொடர்ந்து காட்டப்பட்டிருக்கு.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **ABS** | Asset-Backed Security |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CD** | Certificate of Deposit |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CLO** | Collateralized Loan Obligation |
+| **CP** | Commercial Paper |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DMO** | Debt Management Office (UK) |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EUR** | Euro (ISO 4217) |
+| **FCA** | Financial Conduct Authority |
+| **FICC** | Fixed Income Clearing Corporation |
+| **FMI** | Financial Market Infrastructure |
+| **FX** | Foreign Exchange |
+| **GEMM** | Gilt-Edged Market Maker |
+| **GoC** | Government of Canada |
+| **HKMA** | Hong Kong Monetary Authority |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **MBS** | Mortgage-Backed Security |
+| **MI** | Multilateral Instrument (Canadian securities rule, e.g. MI 96-101) |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **SFC** | Securities and Futures Commission (Hong Kong) |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SRO** | Self-Regulatory Organization |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **UPI** | Unique Product Identifier |
+<!-- abbreviations-used:end -->

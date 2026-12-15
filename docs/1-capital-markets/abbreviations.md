@@ -215,6 +215,192 @@ Every OTC derivative trade Bank Of Toronto books has to be reported *somewhere* 
 
 ---
 
+## 11. Exchanges, Clearing Houses & Market Infrastructure
+
+> Named exchanges, CCPs, CSDs, payment systems and trade repositories that the modules use as concrete examples.
+
+| Abbreviation | Full Form | Meaning |
+|---|---|---|
+| **APA** | Approved Publication Arrangement | MiFIR entity that publishes post-trade transparency (price/volume) for OTC trades on the firm's behalf. See [Module 20](../2-reporting/module-20-mifid-reporting.md). |
+| **ATS** | Alternative Trading System | A non-exchange trading venue (in Canada: Nasdaq CXC/CX2, Omega ATS) that matches orders under securities-regulator oversight; the North American cousin of an EU MTF. See [Module 4](./module-04-equity.md). |
+| **CDCC** | Canadian Derivatives Clearing Corporation | TMX Group's CCP for Montréal Exchange futures/options and Canadian repo — Canada's equivalent of OCC/CME Clearing. See [Module 3](./module-03-trade-lifecycle.md), [Module 4](./module-04-equity.md), [Module 5](./module-05-fixed-income.md). |
+| **CDSX** | CDS Clearing and Depository Services' settlement system | Canada's securities settlement system operated by CDS (TMX Group), where Canadian equity and bond trades settle DvP. See [Module 3](./module-03-trade-lifecycle.md), [Module 4](./module-04-equity.md), [Module 5](./module-05-fixed-income.md). |
+| **CHAPS** | Clearing House Automated Payment System | The UK's high-value sterling RTGS payment system, operated by the Bank of England. See [Module 15](./module-15-listed-derivatives.md), [Systems Landscape](./systems-landscape.md). |
+| **CLS** | Continuous Linked Settlement | FX settlement system that settles both currency legs simultaneously (PvP), eliminating FX settlement (Herstatt) risk; not a CCP. See [Module 3](./module-03-trade-lifecycle.md), [Module 6](./module-06-fx.md). |
+| **CME** | Chicago Mercantile Exchange (CME Group) | The world's largest derivatives exchange group — home of SOFR, equity-index, FX and commodity futures. Appears throughout as the reference US futures venue/CCP (Module 15). See [Module 3](./module-03-trade-lifecycle.md), [Module 4](./module-04-equity.md), [Module 6](./module-06-fx.md). |
+| **DTC** | Depository Trust Company | The US Central Securities Depository (part of DTCC). See [Module 1](./module-01-fundamentals.md), [Module 4](./module-04-equity.md), [Module 13](./module-13-parties-leis.md). |
+| **DTCC** | Depository Trust & Clearing Corporation | US post-trade infrastructure group — parent of DTC, NSCC and FICC, and operator of the DTCC GTR trade repositories. See [Module 3](./module-03-trade-lifecycle.md), [Module 4](./module-04-equity.md), [Module 5](./module-05-fixed-income.md). |
+| **EBS** | Electronic Broking Services | Interdealer electronic FX spot trading platform (CME Group). See [Module 3](./module-03-trade-lifecycle.md), [Module 6](./module-06-fx.md). |
+| **FCM** | Futures Commission Merchant | A US clearing broker that gives clients access to a futures CCP and holds their margin. See [Module 7](./module-07-commodities.md), [Systems Landscape](./systems-landscape.md). |
+| **FICC** | Fixed Income Clearing Corporation | DTCC's CCP for US Treasury and agency MBS trades, including repo. See [Module 5](./module-05-fixed-income.md), [Systems Landscape](./systems-landscape.md). |
+| **FMI** | Financial Market Infrastructure | Umbrella term for CCPs, CSDs, payment systems and trade repositories — the "plumbing" CPMI-IOSCO's PFMI standards govern. See [Module 4](./module-04-equity.md), [Module 5](./module-05-fixed-income.md), [Module 6](./module-06-fx.md). |
+| **GTR** | Global Trade Repository (DTCC) | DTCC's family of trade repositories receiving EMIR, CFTC, ASIC, MAS and other derivative reports. See [Module 6](./module-06-fx.md), [Module 8](./module-08-rates.md), [Module 9](./module-09-credit.md). |
+| **HKEX** | Hong Kong Exchanges and Clearing | Operator of the Hong Kong stock and futures exchanges and their clearing houses. See [Module 7](./module-07-commodities.md), [Module 15](./module-15-listed-derivatives.md). |
+| **ICE** | Intercontinental Exchange | Global exchange and clearing group (ICE Futures Europe, ICE Clear) — Brent futures, ICE Clear Credit for CDS clearing, and the NYSE's parent company. See [Module 1](./module-01-fundamentals.md), [Module 3](./module-03-trade-lifecycle.md), [Module 6](./module-06-fx.md). |
+| **LBMA** | London Bullion Market Association | Trade body that sets the standards (Good Delivery, LBMA Gold Price) for the London OTC gold and silver market. See [Module 7](./module-07-commodities.md). |
+| **LME** | London Metal Exchange | The global exchange for base-metal futures (copper, aluminium, nickel); used in the commodities module as the metals venue. See [Module 7](./module-07-commodities.md). |
+| **LSE** | London Stock Exchange | The UK's main equity exchange, part of LSEG. See [Module 4](./module-04-equity.md), [Systems Landscape](./systems-landscape.md). |
+| **LSEG** | London Stock Exchange Group | Parent group of the LSE, LCH/SwapClear and FTSE Russell. See [Module 3](./module-03-trade-lifecycle.md), [Module 16](../2-reporting/module-16-sftr-reporting.md), [Systems Landscape](./systems-landscape.md). |
+| **LVTS** | Large Value Transfer System | Canada's former high-value payment system, replaced by Lynx in 2021. See [Module 4](./module-04-equity.md), [Module 15](./module-15-listed-derivatives.md), [Systems Landscape](./systems-landscape.md). |
+| **MX** | Montréal Exchange | Canada's derivatives exchange (TMX Group) — lists BAX, CGB and SXF futures; its trades clear through CDCC. See [Module 3](./module-03-trade-lifecycle.md), [Module 8](./module-08-rates.md), [Module 15](./module-15-listed-derivatives.md). |
+| **NASDAQ** | National Association of Securities Dealers Automated Quotations | US electronic equity exchange (now Nasdaq, Inc.); in Canada, Nasdaq CXC/CX2 operate as ATSs. See [Module 1](./module-01-fundamentals.md), [Module 2](./module-02-hierarchy.md), [Module 4](./module-04-equity.md). |
+| **NGX** | Natural Gas Exchange | Calgary-based energy exchange and CCP (TMX Group) for Canadian natural gas and power — clears the AECO gas contracts in Module 7. See [Module 3](./module-03-trade-lifecycle.md), [Module 7](./module-07-commodities.md), [Module 25](./module-25-position-deep-dive.md). |
+| **NSCC** | National Securities Clearing Corporation | DTCC's CCP for US equities, netting trades through Continuous Net Settlement (CNS). See [Module 4](./module-04-equity.md), [Module 6](./module-06-fx.md), [Module 11](./module-11-risk-exposure.md). |
+| **NYSE** | New York Stock Exchange | The largest US equity exchange (MIC `XNYS`), owned by ICE. See [Module 1](./module-01-fundamentals.md), [Module 4](./module-04-equity.md), [Module 10](./module-10-valuation.md). |
+| **OCC** | Options Clearing Corporation | The CCP for all US exchange-listed equity options. See [Module 4](./module-04-equity.md), [Module 7](./module-07-commodities.md), [Module 13](./module-13-parties-leis.md). |
+| **OTF** | Organised Trading Facility | MiFID II venue category for non-equity instruments (bonds, derivatives) where the operator has discretion over how orders match. See [Module 20](../2-reporting/module-20-mifid-reporting.md). |
+| **RM** | Regulated Market | MiFID II's term for a formal exchange (e.g. LSE, Euronext), the top venue category alongside MTF and OTF. See [Module 20](../2-reporting/module-20-mifid-reporting.md). |
+| **T2S** | TARGET2-Securities | The Eurosystem's single securities-settlement platform used by EU CSDs. See [Systems Landscape](./systems-landscape.md). |
+| **TARGET2** | Trans-European Automated Real-time Gross settlement Express Transfer system | The Eurosystem's euro high-value payment system. See [Systems Landscape](./systems-landscape.md). |
+| **TIW** | Trade Information Warehouse | DTCC's central record for credit derivatives (CDS) — lifecycle events and credit-event processing. See [Module 3](./module-03-trade-lifecycle.md), [Module 9](./module-09-credit.md). |
+| **TMX** | TMX Group | The Canadian exchange group that owns TSX, TSX Venture, the Montréal Exchange, CDCC, CDS and NGX. See [Module 4](./module-04-equity.md), [Module 15](./module-15-listed-derivatives.md), [Systems Landscape](./systems-landscape.md). |
+| **TSX** | Toronto Stock Exchange | Canada's senior equity exchange (TMX Group); "S&P/TSX 60" is its benchmark large-cap index. See [Module 4](./module-04-equity.md), [Module 15](./module-15-listed-derivatives.md), [Systems Landscape](./systems-landscape.md). |
+
+---
+
+## 12. Central Banks, Regulators & Standards Bodies (Additional)
+
+> Central banks, national/provincial regulators, SROs and numbering bodies referenced across the modules, beyond the core list in sections 08–09.
+
+| Abbreviation | Full Form | Meaning |
+|---|---|---|
+| **AMF** | Autorité des marchés financiers | Québec's securities regulator (one of the Canadian CSA members); also the name of France's markets regulator. See [Systems Landscape](./systems-landscape.md). |
+| **ANNA** | Association of National Numbering Agencies | Global body of the national agencies that allocate ISINs; co-owns the ANNA-DSB. See [Module 2](./module-02-hierarchy.md), [Module 18](../2-reporting/module-18-upi-uti-dsb-deep-dive.md), [Module 19](./module-19-interest-rate-swap-deep-dive.md). |
+| **ASC** | Alberta Securities Commission (in accounting context: Accounting Standards Codification, e.g. ASC 820) | Alberta's securities regulator (NGX's primary regulator); separately, "ASC 820" is the US GAAP fair-value standard. See [Module 7](./module-07-commodities.md), [Module 10](./module-10-valuation.md), [Module 22](./module-22-hedging-deep-dive.md). |
+| **ASIC** | Australian Securities and Investments Commission | Australia's markets regulator and derivatives trade-reporting regime. See [Module 26](./module-26-otc-derivative-usd-cad-forward-complete-lifecycle.md). |
+| **BIS** | Bank for International Settlements | The "central bank of central banks" in Basel — hosts BCBS and CPMI and runs the Triennial FX Survey. See [Module 6](./module-06-fx.md), [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **CSSF** | Commission de Surveillance du Secteur Financier | Luxembourg's financial regulator (an EU NCA). See [Systems Landscape](./systems-landscape.md). |
+| **DMO** | Debt Management Office (UK) | Executive agency of HM Treasury that issues and manages UK government debt (gilts) — subject of Module 17. See [Module 4](./module-04-equity.md), [Module 5](./module-05-fixed-income.md), [Module 6](./module-06-fx.md). |
+| **DSB** | Derivatives Service Bureau (ANNA-DSB) | The ANNA-owned utility that issues ISINs for OTC derivatives and is the sole UPI issuer (Module 18). See [Module 2](./module-02-hierarchy.md), [Module 18](../2-reporting/module-18-upi-uti-dsb-deep-dive.md), [Module 19](./module-19-interest-rate-swap-deep-dive.md). |
+| **EBA** | European Banking Authority | EU authority setting prudential/banking rules (sister body of ESMA). See [Systems Landscape](./systems-landscape.md). |
+| **ECB** | European Central Bank | The euro area's central bank; administers €STR. See [Module 24](./module-24-basis-points-deep-dive.md), [Systems Landscape](./systems-landscape.md). |
+| **ESCB** | European System of Central Banks | The ECB plus the national central banks of all EU member states. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **FOMC** | Federal Open Market Committee | The US Federal Reserve committee that sets the policy rate. See [Module 24](./module-24-basis-points-deep-dive.md). |
+| **IIROC** | Investment Industry Regulatory Organization of Canada | Former Canadian dealer SRO, merged with MFDA into CIRO in 2023. See [Systems Landscape](./systems-landscape.md). |
+| **MAS** | Monetary Authority of Singapore | Singapore's central bank and financial regulator (also a derivatives trade-reporting regime). See [Module 26](./module-26-otc-derivative-usd-cad-forward-complete-lifecycle.md). |
+| **MFDA** | Mutual Fund Dealers Association of Canada | Former mutual-fund dealer SRO, merged with IIROC into CIRO in 2023. See [Systems Landscape](./systems-landscape.md). |
+| **MI** | Multilateral Instrument (Canadian securities rule, e.g. MI 96-101) | A rule adopted by some (not all) CSA jurisdictions — MI 96-101 is the derivatives trade-reporting rule outside Ontario/Québec. See [Module 5](./module-05-fixed-income.md), [Module 6](./module-06-fx.md), [Module 7](./module-07-commodities.md). |
+| **RBI** | Reserve Bank of India | India's central bank — relevant to INR NDFs. See [Module 26](./module-26-otc-derivative-usd-cad-forward-complete-lifecycle.md). |
+| **SRO** | Self-Regulatory Organization | An industry body with delegated regulatory powers over its members (e.g. CIRO, FINRA). See [Module 4](./module-04-equity.md), [Module 5](./module-05-fixed-income.md), [Module 6](./module-06-fx.md). |
+| **SSM** | Single Supervisory Mechanism | The ECB-led banking-supervision system for significant euro-area banks. See [Systems Landscape](./systems-landscape.md). |
+| **UMIR** | Universal Market Integrity Rules | CIRO's trading-conduct rules for Canadian equity marketplaces. See [Module 3](./module-03-trade-lifecycle.md), [Module 4](./module-04-equity.md). |
+
+---
+
+## 13. Regulatory Reporting Terms & Report Codes
+
+> Counterparty classifications, MiFIR transparency terms, UK DMO terms, and the four-letter SFTR / EMIR REFIT action-type and SFT-type codes that appear as literal field values.
+
+| Abbreviation | Full Form | Meaning |
+|---|---|---|
+| **AIF** | Alternative Investment Fund | Non-UCITS EU fund (hedge, private equity, real estate) regulated under AIFMD. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **CDE** | Critical Data Elements (CPMI-IOSCO) | The globally harmonised set of derivative reporting fields that EMIR REFIT, CFTC and other regimes aligned to. See [Module 21](../2-reporting/module-21-isda-product-taxonomy-deep-dive.md). |
+| **COBS** | Conduct of Business Sourcebook | The FCA Handbook chapter of client-conduct rules (best execution, client categorisation). See [Module 20](../2-reporting/module-20-mifid-reporting.md). |
+| **COLU** | Collateral update (report action type) | SFTR action type carrying a change in the collateral posted against an SFT. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **CORR** | Correction (report action type) | Action type correcting an earlier, wrongly populated report. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **DBV** | Delivery by Value | CREST mechanism delivering a basket of gilts by value to collateralise overnight cash (used for GC repo in the UK). See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **EROR** | Error (report action type) | Action type cancelling a report that should never have been sent. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **ETRM** | Early termination (report action type) | Action type reporting a transaction ending before its scheduled maturity. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **FC** | Financial Counterparty (EMIR) | EMIR classification for banks, investment firms, insurers, UCITS/AIFs and pension funds — drives clearing, margin and reporting obligations. See [Module 16](../2-reporting/module-16-sftr-reporting.md), [Module 20](../2-reporting/module-20-mifid-reporting.md). |
+| **FIRDS** | Financial Instruments Reference Data System | ESMA's reference-data database of instruments admitted to EU venues — used to decide whether an instrument is in MiFIR scope. See [Module 20](../2-reporting/module-20-mifid-reporting.md). |
+| **GC** | General Collateral | A repo where any security from an agreed basket can be delivered, versus a "specials" repo on one named security. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **GEMM** | Gilt-Edged Market Maker | A primary dealer in UK gilts, obliged to bid in DMO auctions and make markets (Module 17). See [Module 5](./module-05-fixed-income.md), [Module 17](../2-reporting/module-17-dmo-uk-reporting.md). |
+| **LIS** | Large in Scale | MiFIR size threshold above which pre-/post-trade transparency can be waived or deferred. See [Module 20](../2-reporting/module-20-mifid-reporting.md). |
+| **MAR** | Market Abuse Regulation | EU/UK regulation on insider dealing and market manipulation; also the FCA Handbook's Market Conduct sourcebook. See [Module 20](../2-reporting/module-20-mifid-reporting.md). |
+| **MARU** | Margin update (report action type) | SFTR action type reporting margin posted/received for a cleared SFT. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **MAT** | Made Available to Trade | A determination that a cleared OTC derivative must be traded on a venue (SEF in the US, MTF/OTF in the EU). See [Module 21](../2-reporting/module-21-isda-product-taxonomy-deep-dive.md). |
+| **MGLD** | Margin Lending (SFTR Type of SFT) | SFTR code for a margin lending transaction. See [Module 16](../2-reporting/module-16-sftr-reporting.md), [Module 18](../2-reporting/module-18-upi-uti-dsb-deep-dive.md). |
+| **MODI** | Modification (report action type) | Action type reporting a change to an existing transaction's terms. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **NEWT** | New (report action type) | SFTR/EMIR REFIT action type for the first report of a new transaction. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **NFC** | Non-Financial Counterparty (EMIR; NFC+ / NFC- = above / below the clearing threshold) | EMIR classification for corporates; NFC+ firms exceed the clearing threshold and carry fuller obligations. See [Module 16](../2-reporting/module-16-sftr-reporting.md), [Module 20](../2-reporting/module-20-mifid-reporting.md), [Module 22](./module-22-hedging-deep-dive.md). |
+| **PAOF** | Post Auction Option Facility | UK DMO facility letting successful gilt auction bidders buy additional stock after an auction. See [Module 17](../2-reporting/module-17-dmo-uk-reporting.md). |
+| **POSC** | Position component (report action type) | Action type for a trade that has been included in a reported position. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **REUU** | Reuse update (report action type) | SFTR action type reporting how received collateral has been reused. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **SBSC** | Sell-Buy Back / Buy-Sell Back (SFTR Type of SFT) | SFTR code for a buy-sell back or sell-buy back transaction. See [Module 16](../2-reporting/module-16-sftr-reporting.md), [Module 18](../2-reporting/module-18-upi-uti-dsb-deep-dive.md). |
+| **SFT** | Securities Financing Transaction | Repo, reverse repo, securities lending/borrowing, buy-sell back and margin lending — the transactions SFTR covers. See [Module 5](./module-05-fixed-income.md), [Module 12](./module-12-collateral-margin.md), [Module 14](../2-reporting/module-14-regulatory-reporting.md). |
+| **SLEB** | Securities Lending / Borrowing (SFTR Type of SFT) | SFTR code for a securities or commodities lending/borrowing transaction. See [Module 16](../2-reporting/module-16-sftr-reporting.md), [Module 18](../2-reporting/module-18-upi-uti-dsb-deep-dive.md). |
+| **SMS** | Standard Market Size | MiFIR quote size up to which a Systematic Internaliser must honour its published quotes. See [Module 20](../2-reporting/module-20-mifid-reporting.md). |
+| **STO** | Share Trading Obligation (MiFIR Art. 23) | MiFIR rule requiring EU-listed shares to be traded on a venue or SI rather than OTC, with narrow exceptions. See [Module 20](../2-reporting/module-20-mifid-reporting.md). |
+| **UCITS** | Undertakings for Collective Investment in Transferable Securities | EU regulated retail fund framework; a UCITS is an FC under EMIR. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **VALU** | Valuation update (report action type) | Action type carrying a daily mark-to-market update. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **XOFF** | Off-exchange (MIC-style venue code for OTC trades) | The value put in MiFIR's trading-venue field when a trade was executed OTC, not on a venue. See [Module 20](../2-reporting/module-20-mifid-reporting.md). |
+
+---
+
+## 14. Currencies, Benchmarks, Products & Valuation Terms
+
+> ISO currency codes, commodity and futures contract codes, additional benchmarks, and pricing/accounting shorthand.
+
+| Abbreviation | Full Form | Meaning |
+|---|---|---|
+| **AECO** | Alberta Energy Company (AECO-C hub) | Alberta's natural-gas pricing hub — the Canadian benchmark for gas contracts cleared on NGX. See [Module 3](./module-03-trade-lifecycle.md), [Module 7](./module-07-commodities.md). |
+| **ALM** | Asset-Liability Management | Managing the mismatch between a firm's assets and liabilities (rates, liquidity) — a key hedging driver. See [Module 22](./module-22-hedging-deep-dive.md). |
+| **APR** | Annual Percentage Rate | Annualised interest rate quoted without compounding — loan/consumer-credit terminology. Bonds don't quote an APR: they have a fixed coupon rate, and the yield (YTM) is the APR-like, price-adjusted effective annual return. See [Module 1](./module-01-fundamentals.md). |
+| **BAX** | Three-Month Canadian Bankers' Acceptance Futures | Montréal Exchange's legacy short-term CAD interest-rate future (being replaced by CORRA futures). See [Module 8](./module-08-rates.md). |
+| **CAD** | Canadian Dollar (ISO 4217) | Currency code. See [Module 1](./module-01-fundamentals.md), [Module 2](./module-02-hierarchy.md), [Module 3](./module-03-trade-lifecycle.md). |
+| **CCR** | Counterparty Credit Risk | The risk that a counterparty defaults before a trade's final settlement. See [Module 11](./module-11-risk-exposure.md). |
+| **CCS** | Cross-Currency Swap | Swap exchanging principal and periodic interest in two currencies — see the Cross-Currency Swap worked example. |
+| **CD** | Certificate of Deposit | Short-term, fixed-term bank deposit issued as a tradable money-market instrument. See [Module 5](./module-05-fixed-income.md). |
+| **CDX** | Credit Default Swap Index (Markit CDX) | Family of North American/EM credit indices traded as index CDS. See [Module 2](./module-02-hierarchy.md), [Module 9](./module-09-credit.md), [Module 21](../2-reporting/module-21-isda-product-taxonomy-deep-dive.md). |
+| **CGB** | Ten-Year Government of Canada Bond Futures | Montréal Exchange's benchmark Canadian bond future. See [Module 3](./module-03-trade-lifecycle.md), [Module 8](./module-08-rates.md). |
+| **CP** | Commercial Paper | Short-term (≤ 1 year) unsecured money-market debt issued by corporations and banks. See [Module 2](./module-02-hierarchy.md), [Module 5](./module-05-fixed-income.md). |
+| **CS01** | Credit Spread 01 | Change in a credit position's value for a 1 bp move in its credit spread — the credit analogue of DV01. See [Module 24](./module-24-basis-points-deep-dive.md). |
+| **DCF** | Discounted Cash Flow | Valuation method that sums the present values of all future cash flows. See [Module 10](./module-10-valuation.md), [Module 24](./module-24-basis-points-deep-dive.md). |
+| **EM** | Emerging Markets | Developing-economy markets/currencies, often with capital controls (hence NDFs). See [Module 26](./module-26-otc-derivative-usd-cad-forward-complete-lifecycle.md). |
+| **EOD** | End of Day | The daily cut-off snapshot used for positions, valuations and most regulatory reporting. See [Module 25](./module-25-position-deep-dive.md). |
+| **EUR** | Euro (ISO 4217) | Currency code. See [Module 1](./module-01-fundamentals.md), [Module 5](./module-05-fixed-income.md), [Module 14](../2-reporting/module-14-regulatory-reporting.md). |
+| **FX** | Foreign Exchange | The market for exchanging one currency for another — Module 6. See [Module 1](./module-01-fundamentals.md), [Module 2](./module-02-hierarchy.md), [Module 3](./module-03-trade-lifecycle.md). |
+| **GAAP** | Generally Accepted Accounting Principles | A country's accounting rulebook — usually "US GAAP" (FASB). See [Module 10](./module-10-valuation.md). |
+| **GBP** | Pound Sterling (ISO 4217) | Currency code. See [Module 16](../2-reporting/module-16-sftr-reporting.md), [Module 17](../2-reporting/module-17-dmo-uk-reporting.md), [Module 25](./module-25-position-deep-dive.md). |
+| **GoC** | Government of Canada | Issuer of Canadian federal bonds and T-bills, auctioned by the Bank of Canada. See [Module 5](./module-05-fixed-income.md). |
+| **IBOR** | Interbank Offered Rate | Generic name for survey-based benchmarks like LIBOR and CDOR, now largely discontinued. See [Module 8](./module-08-rates.md). |
+| **IFRS** | International Financial Reporting Standards | Accounting standards issued by the IASB (e.g. IFRS 9 hedge accounting, IFRS 13 fair value). See [Module 10](./module-10-valuation.md), [Module 22](./module-22-hedging-deep-dive.md). |
+| **IMM** | International Monetary Market (dates) | Standard quarterly dates (third Wednesday/20th of Mar, Jun, Sep, Dec) used for futures and CDS maturities. |
+| **INR** | Indian Rupee (ISO 4217) | Currency code — a non-convertible currency typically traded as an NDF. See [Module 26](./module-26-otc-derivative-usd-cad-forward-complete-lifecycle.md). |
+| **IR** | Interest Rate | Short for the Rates asset class / an interest-rate product (e.g. "IR Swap"). See [Module 1](./module-01-fundamentals.md), [Module 8](./module-08-rates.md), [Module 9](./module-09-credit.md). |
+| **JGB** | Japanese Government Bond | Government bond of Japan. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **JPY** | Japanese Yen (ISO 4217) | Currency code. See [Module 6](./module-06-fx.md), [Module 16](../2-reporting/module-16-sftr-reporting.md), [Module 24](./module-24-basis-points-deep-dive.md). |
+| **LGD** | Loss Given Default | The share of exposure lost if a counterparty defaults (1 − recovery rate). |
+| **LTV** | Loan-to-Value | Ratio of a loan to the value of the collateral securing it. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+| **MER** | Management Expense Ratio | Annual fund operating cost as a percentage of assets (Canadian term for an ETF/mutual-fund fee). See [Module 24](./module-24-basis-points-deep-dive.md). |
+| **PLC** | Public Limited Company | UK legal-form suffix for a publicly-listed company. See [Module 4](./module-04-equity.md), [Systems Landscape](./systems-landscape.md). |
+| **PV** | Present Value | Today's value of a future cash flow, discounted at the appropriate rate. See [Module 10](./module-10-valuation.md), [Module 26](./module-26-otc-derivative-usd-cad-forward-complete-lifecycle.md). |
+| **RFR** | Risk-Free Rate | Overnight, transaction-based benchmark (SOFR, SONIA, €STR, CORRA) that replaced IBORs. See [Module 8](./module-08-rates.md), [Module 14](../2-reporting/module-14-regulatory-reporting.md), [Module 19](./module-19-interest-rate-swap-deep-dive.md). |
+| **S&P** | Standard & Poor's | Index provider (S&P 500, S&P/TSX 60) and credit-rating agency. See [Module 2](./module-02-hierarchy.md), [Module 4](./module-04-equity.md), [Module 10](./module-10-valuation.md). |
+| **SPAN** | Standard Portfolio Analysis of Risk | CME's portfolio-based method for calculating futures/options initial margin. See [Module 15](./module-15-listed-derivatives.md). |
+| **€STR** | Euro Short-Term Rate | The euro area's overnight risk-free benchmark, published by the ECB. See [Module 1](./module-01-fundamentals.md), [Module 8](./module-08-rates.md), [Module 19](./module-19-interest-rate-swap-deep-dive.md). |
+| **SXF** | S&P/TSX 60 Index Standard Futures | Montréal Exchange's benchmark Canadian equity-index future. See [Module 15](./module-15-listed-derivatives.md). |
+| **USD** | US Dollar (ISO 4217) | Currency code. See [Module 1](./module-01-fundamentals.md), [Module 2](./module-02-hierarchy.md), [Module 4](./module-04-equity.md). |
+| **WTI** | West Texas Intermediate | US crude-oil benchmark grade, priced at Cushing, Oklahoma (CME/NYMEX futures). See [Module 7](./module-07-commodities.md), [Module 10](./module-10-valuation.md), [Module 15](./module-15-listed-derivatives.md). |
+| **XAU** | Gold, one troy ounce (ISO 4217 commodity code) | ISO code used for gold in FX-style quoting (e.g. XAU/USD). See [Module 7](./module-07-commodities.md). |
+
+---
+
+## 15. Systems, Messaging & Technology
+
+> Trading-system categories, messaging standards and data formats that a reporting/IT engineer meets when wiring the flow end to end.
+
+| Abbreviation | Full Form | Meaning |
+|---|---|---|
+| **API** | Application Programming Interface | A programmatic interface between systems (e.g. the ANNA-DSB API for UPI lookups). See [Module 18](../2-reporting/module-18-upi-uti-dsb-deep-dive.md). |
+| **CNS** | Continuous Net Settlement | NSCC's process that nets each member's trades into one daily position per security. See [Module 3](./module-03-trade-lifecycle.md), [Module 4](./module-04-equity.md). |
+| **CTM** | Central Trade Manager (DTCC) | DTCC's institutional trade-matching platform for cash securities. See [Module 3](./module-03-trade-lifecycle.md), [Module 4](./module-04-equity.md), [Systems Landscape](./systems-landscape.md). |
+| **DMA** | Direct Market Access | Electronic access letting a client route orders straight to an exchange through a broker's infrastructure. See [Module 15](./module-15-listed-derivatives.md). |
+| **EMS** | Execution Management System | Front-office system that routes orders to venues and manages execution. See [Module 3](./module-03-trade-lifecycle.md), [Module 4](./module-04-equity.md), [Module 15](./module-15-listed-derivatives.md). |
+| **FIX** | Financial Information eXchange (protocol) | The standard electronic messaging protocol for orders and executions between OMS/EMS, brokers and venues. See [Module 3](./module-03-trade-lifecycle.md), [Module 4](./module-04-equity.md), [Systems Landscape](./systems-landscape.md). |
+| **FpML** | Financial products Markup Language | XML standard for describing OTC derivative trades — used in confirmations and many trade-repository submissions. See [Module 3](./module-03-trade-lifecycle.md), [Module 21](../2-reporting/module-21-isda-product-taxonomy-deep-dive.md), [Module 23](./module-23-otc-forward-swap-option-deep-dive.md). |
+| **OMS** | Order Management System | Front-office system that captures and manages orders before execution. See [Module 3](./module-03-trade-lifecycle.md), [Module 4](./module-04-equity.md), [Module 15](./module-15-listed-derivatives.md). |
+| **POJO** | Plain Old Java Object | A simple Java class without framework dependencies — used here to model trade records. |
+| **PvP** | Payment versus Payment | Settlement mechanism ensuring both currency legs of an FX trade move together (CLS) — the FX analogue of DvP. See [Module 3](./module-03-trade-lifecycle.md), [Module 6](./module-06-fx.md), [Module 7](./module-07-commodities.md). |
+| **RDP** | Regulatory Data Platform | The firm's central platform that sources, enriches and submits trade/position data for regulatory reporting. See [Module 26](./module-26-otc-derivative-usd-cad-forward-complete-lifecycle.md). |
+| **RFQ** | Request for Quote | Trading protocol where a client asks one or more dealers for a price (typical for OTC bonds/derivatives). |
+| **SWIFT** | Society for Worldwide Interbank Financial Telecommunication | The interbank messaging network (MT/ISO 20022 MX messages) for payments, settlement instructions and confirmations. See [Module 3](./module-03-trade-lifecycle.md), [Module 6](./module-06-fx.md), [Systems Landscape](./systems-landscape.md). |
+| **UTC** | Coordinated Universal Time | The time standard required for execution timestamps in regulatory reports. See [Module 3](./module-03-trade-lifecycle.md). |
+| **XML** | Extensible Markup Language | The text format used by ISO 20022, FpML and most regulatory reporting schemas. See [Module 14](../2-reporting/module-14-regulatory-reporting.md), [Module 16](../2-reporting/module-16-sftr-reporting.md), [Module 21](../2-reporting/module-21-isda-product-taxonomy-deep-dive.md). |
+| **XSD** | XML Schema Definition | The file that defines a valid XML message structure — regulators publish XSDs for report validation. See [Module 16](../2-reporting/module-16-sftr-reporting.md). |
+
+---
+
 **How to use this glossary:** if a reporting field or conversation uses an acronym you don't recognize, check here first — most entries link back to the module section where the underlying concept is taught with worked numbers, not just defined.
 
 ---

@@ -453,3 +453,26 @@ FRA → Cap → Floor → Collar → Swaption → Cross-Currency Swap → CDS
 ```
 
 A Cap can be thought of as **a strip of FRA-like options** — one per period — where the buyer pays a premium for the *right* (not obligation) to receive a payment whenever the reference rate rises above a chosen level, protecting a floating-rate borrower without giving up the benefit of rates falling.
+
+---
+
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Example
+
+Every abbreviation that appears in this example, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../docs/1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **IRS** | Interest Rate Swap |
+| **LEI** | Legal Entity Identifier |
+| **MTM** | Mark-to-Market |
+| **OTC** | Over-the-Counter |
+| **UPI** | Unique Product Identifier |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->

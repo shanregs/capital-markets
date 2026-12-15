@@ -479,4 +479,70 @@ Section 9's table states this directly, tying back to [Module 2](./module-02-hie
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **ATS** | Alternative Trading System |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CNS** | Continuous Net Settlement |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **CTM** | Central Trade Manager (DTCC) |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DMO** | Debt Management Office (UK) |
+| **DTC** | Depository Trust Company |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EMS** | Execution Management System |
+| **FCA** | Financial Conduct Authority |
+| **FIX** | Financial Information eXchange (protocol) |
+| **FMI** | Financial Market Infrastructure |
+| **FX** | Foreign Exchange |
+| **HKMA** | Hong Kong Monetary Authority |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **LSE** | London Stock Exchange |
+| **LVTS** | Large Value Transfer System |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **NASDAQ** | National Association of Securities Dealers Automated Quotations |
+| **NSCC** | National Securities Clearing Corporation |
+| **NYSE** | New York Stock Exchange |
+| **OCC** | Options Clearing Corporation |
+| **OMS** | Order Management System |
+| **OSC** | Ontario Securities Commission |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PLC** | Public Limited Company |
+| **S&P** | Standard & Poor's |
+| **SEC** | Securities and Exchange Commission |
+| **SEDOL** | Stock Exchange Daily Official List |
+| **SFC** | Securities and Futures Commission (Hong Kong) |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SRO** | Self-Regulatory Organization |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **TMX** | TMX Group |
+| **TR** | Trade Repository |
+| **TSX** | Toronto Stock Exchange |
+| **UMIR** | Universal Market Integrity Rules |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

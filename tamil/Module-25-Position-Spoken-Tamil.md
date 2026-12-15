@@ -494,3 +494,50 @@ Section 9-ஓட worked CAD 10,000,000 vs. CAD 100,000,000 ஒப்பீடு
 **8. EMIR-ஓட Derivatives Reporting கடமை, ஒரு plain IRS உட்பட, கிட்டத்தட்ட ஒவ்வொரு OTC derivative position-க்கும் பொருந்தும், அது திறந்திருக்கும் வரை தினசரி valuation updates-ஐ கோரும் — அதனால IRS எப்பவும் அங்க scope-ல. MiFID Position Reporting, இதற்கு மாறா, position-limit-subject products-க்கு (Module 7 §8-ஓட commodity derivatives) மட்டும், ஒரு firm-ஓட அந்த குறிப்பிட்ட product-ல ஒட்டுமொத்த position ஒரு regulatory வரம்பைக் கடக்கும்போது மட்டும் பொருந்தும் — ஒரு plain CAD IRS ஒருபோதும் position-limit-subject product இல்ல, அதனால Bank Of Toronto அதுக்குப் பதிலா ஒரு scope-ல உள்ள commodity derivative-ல ஒரு பெரிய, வரம்பைக் கடக்கும் position-ஐ வெச்சிருந்தா மட்டுமே MiFID Position Reporting பொருந்தும்.**
 
 Section 11-ஓட "trade-level reporting vs. position-level reporting" diagram, Module 14 §1-ஓட சொந்த IRS உதாரணத்தை நாலு regimes-க்கும் எதிரா மறுபயன்படுத்தி.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **DTC** | Depository Trust Company |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EOD** | End of Day |
+| **ESMA** | European Securities and Markets Authority |
+| **FX** | Foreign Exchange |
+| **GBP** | Pound Sterling (ISO 4217) |
+| **GTR** | Global Trade Repository (DTCC) |
+| **ICE** | Intercontinental Exchange |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MTM** | Mark-to-Market |
+| **NGX** | Natural Gas Exchange |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **RTS** | Regulatory Technical Standards |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **VaR** | Value at Risk |
+| **VM** | Variation Margin |
+| **WTI** | West Texas Intermediate |
+| **YTM** | Yield to Maturity |
+<!-- abbreviations-used:end -->

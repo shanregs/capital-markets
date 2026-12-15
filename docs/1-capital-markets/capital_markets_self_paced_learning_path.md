@@ -678,3 +678,54 @@ Pay particular attention to:
 > **Asset Class → Product → Instrument → Trade**
 
 Once this hierarchy is clear, move into the Asset Class Roadmap **one asset class at a time**, starting with **Module 4: Equity** — it's the simplest product set to see the full eight-part pattern (Section header above) work end to end before applying it to Fixed Income, FX, Commodities, Rates, and Credit. The later topics — valuation, collateral, exposure and regulatory reporting — will be much easier to connect once a couple of asset classes are familiar.
+
+---
+
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Page
+
+Every abbreviation that appears in this page, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CLO** | Collateralized Loan Obligation |
+| **CSD** | Central Securities Depository |
+| **CTD** | Cheapest to Deliver |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **CVA** | Credit Valuation Adjustment |
+| **DCF** | Discounted Cash Flow |
+| **DMO** | Debt Management Office (UK) |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FCA** | Financial Conduct Authority |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **HKMA** | Hong Kong Monetary Authority |
+| **IM** | Initial Margin |
+| **IR** | Interest Rate |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MTM** | Mark-to-Market |
+| **NYSE** | New York Stock Exchange |
+| **OIS** | Overnight Index Swap |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PFE** | Potential Future Exposure |
+| **PV** | Present Value |
+| **SEDOL** | Stock Exchange Daily Official List |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **UMR** | Uncleared Margin Rules |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **VM** | Variation Margin |
+| **YTM** | Yield to Maturity |
+<!-- abbreviations-used:end -->

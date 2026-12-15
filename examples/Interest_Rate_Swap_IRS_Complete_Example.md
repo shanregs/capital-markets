@@ -679,3 +679,28 @@ Credit/default risk → CDS → Credit protection
 ```
 
 This is one of the most useful ways to understand the entire derivatives universe.
+
+---
+
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Example
+
+Every abbreviation that appears in this example, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../docs/1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **IRS** | Interest Rate Swap |
+| **LEI** | Legal Entity Identifier |
+| **MTM** | Mark-to-Market |
+| **OTC** | Over-the-Counter |
+| **PV** | Present Value |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->

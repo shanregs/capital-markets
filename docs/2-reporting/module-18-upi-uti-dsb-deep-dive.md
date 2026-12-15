@@ -356,4 +356,53 @@ Section 7's takeaway restates Section 5's point in the context of the full ident
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **ANNA** | Association of National Numbering Agencies |
+| **API** | Application Programming Interface |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDOR** | Canadian Dollar Offered Rate |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CPMI** | Committee on Payments and Market Infrastructures |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **DMO** | Debt Management Office (UK) |
+| **DSB** | Derivatives Service Bureau (ANNA-DSB) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **ESMA** | European Securities and Markets Authority |
+| **FCA** | Financial Conduct Authority |
+| **FSB** | Financial Stability Board |
+| **ICE** | Intercontinental Exchange |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **ISO** | International Organization for Standardization |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **MGLD** | Margin Lending (SFTR Type of SFT) |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **OTC** | Over-the-Counter |
+| **REFIT** | Regulatory Fitness and Performance Programme (as in "EMIR REFIT") |
+| **SBSC** | Sell-Buy Back / Buy-Sell Back (SFTR Type of SFT) |
+| **SDR** | Swap Data Repository |
+| **SEC** | Securities and Exchange Commission |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SLEB** | Securities Lending / Borrowing (SFTR Type of SFT) |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

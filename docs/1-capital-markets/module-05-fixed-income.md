@@ -462,4 +462,55 @@ Section 9's worked diagram states this explicitly: the same underlying bond prod
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **ABS** | Asset-Backed Security |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CD** | Certificate of Deposit |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CLO** | Collateralized Loan Obligation |
+| **CP** | Commercial Paper |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DMO** | Debt Management Office (UK) |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EUR** | Euro (ISO 4217) |
+| **FCA** | Financial Conduct Authority |
+| **FICC** | Fixed Income Clearing Corporation |
+| **FMI** | Financial Market Infrastructure |
+| **FX** | Foreign Exchange |
+| **GEMM** | Gilt-Edged Market Maker |
+| **GoC** | Government of Canada |
+| **HKMA** | Hong Kong Monetary Authority |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **MBS** | Mortgage-Backed Security |
+| **MI** | Multilateral Instrument (Canadian securities rule, e.g. MI 96-101) |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **SFC** | Securities and Futures Commission (Hong Kong) |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SRO** | Self-Regulatory Organization |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **UPI** | Unique Product Identifier |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

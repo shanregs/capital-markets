@@ -695,4 +695,45 @@ Two trades can share the exact same Underlier while being wildly different in si
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **APR** | Annual Percentage Rate |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDOR** | Canadian Dollar Offered Rate |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSD** | Central Securities Depository |
+| **DTC** | Depository Trust Company |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EUR** | Euro (ISO 4217) |
+| **FX** | Foreign Exchange |
+| **ICE** | Intercontinental Exchange |
+| **IR** | Interest Rate |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **LIBOR** | London Interbank Offered Rate |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MTM** | Mark-to-Market |
+| **NASDAQ** | National Association of Securities Dealers Automated Quotations |
+| **NYSE** | New York Stock Exchange |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PV01** | Present Value of a 01 (one basis point) |
+| **SOFR** | Secured Overnight Financing Rate |
+| **SONIA** | Sterling Overnight Index Average |
+| **€STR** | Euro Short-Term Rate |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **USD** | US Dollar (ISO 4217) |
+| **YTM** | Yield to Maturity |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

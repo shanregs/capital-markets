@@ -442,4 +442,48 @@ Section 08 states this directly: FRTB "explicitly penalizes banks... for holding
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **ASC** | Alberta Securities Commission (in accounting context: Accounting Standards Codification, e.g. ASC 820) |
+| **BCBS** | Basel Committee on Banking Supervision |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **DCF** | Discounted Cash Flow |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FASB** | Financial Accounting Standards Board |
+| **FRA** | Forward Rate Agreement |
+| **FRTB** | Fundamental Review of the Trading Book |
+| **FX** | Foreign Exchange |
+| **GAAP** | Generally Accepted Accounting Principles |
+| **IASB** | International Accounting Standards Board |
+| **IFRS** | International Financial Reporting Standards |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IPV** | Independent Price Verification |
+| **IR** | Interest Rate |
+| **IRS** | Interest Rate Swap |
+| **MTM** | Mark-to-Market |
+| **NPV** | Net Present Value |
+| **NYSE** | New York Stock Exchange |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PV** | Present Value |
+| **S&P** | Standard & Poor's |
+| **SEC** | Securities and Exchange Commission |
+| **USD** | US Dollar (ISO 4217) |
+| **WTI** | West Texas Intermediate |
+| **YTM** | Yield to Maturity |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

@@ -556,4 +556,88 @@ Section 12's country-equivalents table flags this explicitly: SFTR (EU) and UK S
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Page
+
+Every abbreviation that appears in this page, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **AMF** | Autorité des marchés financiers |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CHAPS** | Clearing House Automated Payment System |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **CSSF** | Commission de Surveillance du Secteur Financier |
+| **CTM** | Central Trade Manager (DTCC) |
+| **DTC** | Depository Trust Company |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DvP** | Delivery versus Payment |
+| **EBA** | European Banking Authority |
+| **ECB** | European Central Bank |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EMS** | Execution Management System |
+| **ESMA** | European Securities and Markets Authority |
+| **EUR** | Euro (ISO 4217) |
+| **FCA** | Financial Conduct Authority |
+| **FCM** | Futures Commission Merchant |
+| **FICC** | Fixed Income Clearing Corporation |
+| **FINRA** | Financial Industry Regulatory Authority |
+| **FIX** | Financial Information eXchange (protocol) |
+| **FMI** | Financial Market Infrastructure |
+| **FpML** | Financial products Markup Language |
+| **FX** | Foreign Exchange |
+| **GBP** | Pound Sterling (ISO 4217) |
+| **GTR** | Global Trade Repository (DTCC) |
+| **ICE** | Intercontinental Exchange |
+| **ICSD** | International Central Securities Depository |
+| **IIROC** | Investment Industry Regulatory Organization of Canada |
+| **IRS** | Interest Rate Swap |
+| **ISO** | International Organization for Standardization |
+| **LCH** | London Clearing House (LCH Group) |
+| **LSE** | London Stock Exchange |
+| **LSEG** | London Stock Exchange Group |
+| **LVTS** | Large Value Transfer System |
+| **MFDA** | Mutual Fund Dealers Association of Canada |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTM** | Mark-to-Market |
+| **MX** | Montréal Exchange |
+| **NASDAQ** | National Association of Securities Dealers Automated Quotations |
+| **NCA** | National Competent Authority (in UK DMO auctions: Non-Competitive Allotment) |
+| **NSCC** | National Securities Clearing Corporation |
+| **OCC** | Options Clearing Corporation |
+| **OMS** | Order Management System |
+| **OSC** | Ontario Securities Commission |
+| **OSFI** | Office of the Superintendent of Financial Institutions |
+| **OTC** | Over-the-Counter |
+| **PLC** | Public Limited Company |
+| **PRA** | Prudential Regulation Authority |
+| **S&P** | Standard & Poor's |
+| **SDR** | Swap Data Repository |
+| **SEC** | Securities and Exchange Commission |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SRO** | Self-Regulatory Organization |
+| **SSM** | Single Supervisory Mechanism |
+| **SWIFT** | Society for Worldwide Interbank Financial Telecommunication |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **T2S** | TARGET2-Securities |
+| **TARGET2** | Trans-European Automated Real-time Gross settlement Express Transfer system |
+| **TMX** | TMX Group |
+| **TR** | Trade Repository |
+| **TSX** | Toronto Stock Exchange |
+| **USD** | US Dollar (ISO 4217) |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

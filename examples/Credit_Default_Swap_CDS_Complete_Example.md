@@ -251,3 +251,36 @@ Credit/default risk → CDS → Credit protection, insurance-like risk transfer
 ```
 
 Just as an IRS transforms floating interest rate risk into fixed, and an FX Forward transforms future FX uncertainty into a locked rate, a CDS transforms default risk into a fixed, budgetable insurance premium.
+
+---
+
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Example
+
+Every abbreviation that appears in this example, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../docs/1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FX** | Foreign Exchange |
+| **ICE** | Intercontinental Exchange |
+| **IM** | Initial Margin |
+| **IMM** | International Monetary Market (dates) |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **MTM** | Mark-to-Market |
+| **OTC** | Over-the-Counter |
+| **PV** | Present Value |
+| **SEC** | Securities and Exchange Commission |
+| **SIMM** | Standard Initial Margin Model (ISDA) |
+| **UMR** | Uncleared Margin Rules |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **VM** | Variation Margin |
+<!-- abbreviations-used:end -->

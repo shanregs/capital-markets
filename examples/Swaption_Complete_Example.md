@@ -334,3 +334,24 @@ Swaption → Cross-Currency Swap → CDS
 ```
 
 A Cross-Currency Swap looks like an IRS at first glance — periodic exchanges of interest — but adds a genuinely new feature none of this series' products have shown yet: the **notional itself is physically exchanged**, in two different currencies, both at the start of the trade and again at maturity.
+
+---
+
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Example
+
+Every abbreviation that appears in this example, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../docs/1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **IRS** | Interest Rate Swap |
+| **LEI** | Legal Entity Identifier |
+| **MTM** | Mark-to-Market |
+| **UPI** | Unique Product Identifier |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->

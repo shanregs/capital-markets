@@ -181,3 +181,34 @@ Need for a foreign currency, right now → FX Spot → Immediate exchange, no fo
 ```
 
 FX Spot is the simplest possible FX trade — everything more complex in the FX product family (Forward, Swap, Option — see [Module 6](../docs/1-capital-markets/module-06-fx.md)) is built by adding a future date, an option feature, or by combining two Spot/Forward legs together.
+
+---
+
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Example
+
+Every abbreviation that appears in this example, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../docs/1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CLS** | Continuous Linked Settlement |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FX** | Foreign Exchange |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **ISO** | International Organization for Standardization |
+| **LEI** | Legal Entity Identifier |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **PvP** | Payment versus Payment |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SWIFT** | Society for Worldwide Interbank Financial Telecommunication |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->

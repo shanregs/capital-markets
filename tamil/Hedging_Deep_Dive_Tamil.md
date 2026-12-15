@@ -854,3 +854,36 @@ Hedging-ஐ புரிந்துகொள்ள இந்தக் கேள
 
 இந்தக் கேள்விக்கு தெளிவான பதில் இருந்தால், hedge-ன் பொருளாதாரம், risk sizing,
 trade capture மற்றும் reporting தேவைகளை சரியாக வடிவமைக்க முடியும்.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Page-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த page-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **ALM** | Asset-Liability Management |
+| **ASC** | Alberta Securities Commission (in accounting context: Accounting Standards Codification, e.g. ASC 820) |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **ESMA** | European Securities and Markets Authority |
+| **FASB** | Financial Accounting Standards Board |
+| **FX** | Foreign Exchange |
+| **GAAP** | Generally Accepted Accounting Principles |
+| **IFRS** | International Financial Reporting Standards |
+| **INR** | Indian Rupee (ISO 4217) |
+| **ISDA** | International Swaps and Derivatives Association |
+| **LGD** | Loss Given Default |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **S&P** | Standard & Poor's |
+| **USD** | US Dollar (ISO 4217) |
+| **WTI** | West Texas Intermediate |
+<!-- abbreviations-used:end -->

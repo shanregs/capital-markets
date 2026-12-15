@@ -354,3 +354,45 @@ Section 07-ஓட annotation இதை நேரடியா சொல்லு�
 **7. Reporting FAILURES தரவு விடுபடுறதைப் பத்தி மட்டுமில்ல — தாமதமான reporting (T+1 deadline-ஐ தவறவிடுவது, Section 04-ஓட table), அல்லது ஆரம்பத்துல தவறா இருந்து ஒரு reconciliation break flag பண்ணப்பட்டப்புறம் மட்டுமே சரிசெய்யப்பட்ட reports (Section 03) ரெண்டுமே, trade-ஓட data பின்னாடி யாராவது சரிபார்க்கும் நேரத்துல முழுசா துல்லியமா இருந்தாலும், regulatory அபராதத்தை ஈர்க்கலாம்.**
 
 Section 08 இதை நேரடியா சொல்லுது: regulators "தரவு விடுபடுறதுக்கு மட்டுமில்ல, reporting FAILURES-க்கே firms-க்கு அபராதம் விதிக்கறாங்க — தாமதமான reports, reconcile ஆகாத breaks, தவறான field நிரப்பல் எல்லாம் உண்மையான, கணிசமான regulatory அபராதங்களை ஈர்த்திருக்கு" — சரியான நேரமும் முதல்-தடவை துல்லியமும் சுயாதீனமா அமல்படுத்தக்கூடிய கடமைகள், இறுதியில சரியாகும் என்ற நல்ல-இருக்கற-விஷயம் மட்டுமில்ல.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CPMI** | Committee on Payments and Market Infrastructures |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EUR** | Euro (ISO 4217) |
+| **FX** | Foreign Exchange |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IPV** | Independent Price Verification |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **ISO** | International Organization for Standardization |
+| **LEI** | Legal Entity Identifier |
+| **LIBOR** | London Interbank Offered Rate |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTM** | Mark-to-Market |
+| **NCA** | National Competent Authority (in UK DMO auctions: Non-Competitive Allotment) |
+| **OTC** | Over-the-Counter |
+| **REFIT** | Regulatory Fitness and Performance Programme (as in "EMIR REFIT") |
+| **RFR** | Risk-Free Rate |
+| **RTS** | Regulatory Technical Standards |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **UPI** | Unique Product Identifier |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **XML** | Extensible Markup Language |
+<!-- abbreviations-used:end -->

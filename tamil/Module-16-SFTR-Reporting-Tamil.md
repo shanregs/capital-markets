@@ -880,3 +880,73 @@ Section 2c-ஓட Custodian Trust Co. (Maple Leaf Pension Fund-ஓட agent lend
 **15. EUR 54,347,826 — Section 11b-ஓட reverse formula-வை பயன்படுத்தி, Required Collateral = 50,000,000 / (1 − 0.08) = 50,000,000 / 0.92 ≈ EUR 54,347,826.**
 
 Section 11b-ஓட "கவனிக்க வேண்டிய பொறி" குறிப்புப்படி, EUR 54,000,000 (cash தொகையோட 108%) என்ற அப்பாவித்தனமான ஊகம் trade-ஐ under-collateralize பண்ணும், ஏன்னா haircut cash தொகைக்கு எதிரா இல்ல, collateral-ஓட மதிப்புக்கு எதிரா வரையறுக்கப்படுது — Section 11b-ஓட சொந்த EUR 100,000,000 / 5% worked example-ஓட அதே reverse-formula mechanic, இந்தக் கேள்வியோட சொந்த எண்களோட.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **AIF** | Alternative Investment Fund |
+| **BIS** | Bank for International Settlements |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **COLU** | Collateral update (report action type) |
+| **CORR** | Correction (report action type) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **DBV** | Delivery by Value |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EROR** | Error (report action type) |
+| **ESCB** | European System of Central Banks |
+| **ESMA** | European Securities and Markets Authority |
+| **ETRM** | Early termination (report action type) |
+| **EUR** | Euro (ISO 4217) |
+| **FC** | Financial Counterparty (EMIR) |
+| **FCA** | Financial Conduct Authority |
+| **FSB** | Financial Stability Board |
+| **GBP** | Pound Sterling (ISO 4217) |
+| **GC** | General Collateral |
+| **IM** | Initial Margin |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **ISO** | International Organization for Standardization |
+| **JGB** | Japanese Government Bond |
+| **JPY** | Japanese Yen (ISO 4217) |
+| **LEI** | Legal Entity Identifier |
+| **LSEG** | London Stock Exchange Group |
+| **LTV** | Loan-to-Value |
+| **MARU** | Margin update (report action type) |
+| **MGLD** | Margin Lending (SFTR Type of SFT) |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MODI** | Modification (report action type) |
+| **MTM** | Mark-to-Market |
+| **NEWT** | New (report action type) |
+| **NFC** | Non-Financial Counterparty (EMIR; NFC+ / NFC- = above / below the clearing threshold) |
+| **OTC** | Over-the-Counter |
+| **POSC** | Position component (report action type) |
+| **REFIT** | Regulatory Fitness and Performance Programme (as in "EMIR REFIT") |
+| **REUU** | Reuse update (report action type) |
+| **RTS** | Regulatory Technical Standards |
+| **S&P** | Standard & Poor's |
+| **SBSC** | Sell-Buy Back / Buy-Sell Back (SFTR Type of SFT) |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SLEB** | Securities Lending / Borrowing (SFTR Type of SFT) |
+| **SOFR** | Secured Overnight Financing Rate |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **TR** | Trade Repository |
+| **UCITS** | Undertakings for Collective Investment in Transferable Securities |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **VALU** | Valuation update (report action type) |
+| **VM** | Variation Margin |
+| **XML** | Extensible Markup Language |
+| **XSD** | XML Schema Definition |
+<!-- abbreviations-used:end -->

@@ -308,4 +308,47 @@ Section 08 distinguishes these directly: SA-CCR formalizes this module's Current
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **BCBS** | Basel Committee on Banking Supervision |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCAR** | Comprehensive Capital Analysis and Review |
+| **CCP** | Central Counterparty |
+| **CCR** | Counterparty Credit Risk |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CE** | Current Exposure |
+| **CVA** | Credit Valuation Adjustment |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FRA** | Forward Rate Agreement |
+| **FRTB** | Fundamental Review of the Trading Book |
+| **FX** | Foreign Exchange |
+| **ICE** | Intercontinental Exchange |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IR** | Interest Rate |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **LCH** | London Clearing House (LCH Group) |
+| **MTM** | Mark-to-Market |
+| **NSCC** | National Securities Clearing Corporation |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PFE** | Potential Future Exposure |
+| **PvP** | Payment versus Payment |
+| **SA-CCR** | Standardised Approach for Counterparty Credit Risk |
+| **SIMM** | Standard Initial Margin Model (ISDA) |
+| **UMR** | Uncleared Margin Rules |
+| **USD** | US Dollar (ISO 4217) |
+| **VaR** | Value at Risk |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

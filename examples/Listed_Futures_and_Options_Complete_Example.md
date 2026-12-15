@@ -223,3 +223,40 @@ Need for standardized, fungible, exchange-cleared exposure → Listed Derivative
 ```
 
 Where every OTC example in this series ([IRS](./Interest_Rate_Swap_IRS_Complete_Example.md), [FX Forward](./FX_Forward_Complete_Example.md), [Commodity Swap](./Commodity_Swap_Complete_Example.md), [CDS](./Credit_Default_Swap_CDS_Complete_Example.md), [Equity TRS](./Equity_Total_Return_Swap_Complete_Example.md)) is built around two counterparties negotiating bespoke terms, a Listed Derivative trades the ability to customize terms for the ability to transact instantly, anonymously, and with the CCP's credit standing behind every trade from the very first second.
+
+---
+
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Example
+
+Every abbreviation that appears in this example, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../docs/1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CCP** | Central Counterparty |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EUR** | Euro (ISO 4217) |
+| **FX** | Foreign Exchange |
+| **IM** | Initial Margin |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **OCC** | Options Clearing Corporation |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **S&P** | Standard & Poor's |
+| **SIMM** | Standard Initial Margin Model (ISDA) |
+| **TRS** | Total Return Swap |
+| **UMR** | Uncleared Margin Rules |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **VM** | Variation Margin |
+| **WTI** | West Texas Intermediate |
+<!-- abbreviations-used:end -->

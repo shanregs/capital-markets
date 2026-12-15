@@ -1214,3 +1214,28 @@ Protection + Flexibility
 IRS-க்கு பதில்:
 
 ### **Floating Interest Rate Risk-ஐ manage செய்ய.**
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Page-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த page-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **INR** | Indian Rupee (ISO 4217) |
+| **IRS** | Interest Rate Swap |
+| **LEI** | Legal Entity Identifier |
+| **MTM** | Mark-to-Market |
+| **PV** | Present Value |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->

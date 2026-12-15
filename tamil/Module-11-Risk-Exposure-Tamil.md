@@ -327,3 +327,46 @@ Section 07-ஓட takeaway உண்மையான ஆபத்தை நேர
 **7. வேறு கேள்விகள் — BCBS SA-CCR ஒரு வங்கி தன் derivatives book-ல COUNTERPARTY CREDIT RISK-க்கு எதிரா எவ்வளவு regulatory capital வெச்சிருக்கணும்ங்கறதை அளக்குது (ஒரு குறிப்பிட்ட trading partner பணம் கொடுக்கத் தவறும் risk, Sections 01-04-ஓட கவலை); Federal Reserve CCAR ஒரு வங்கி ஒரு முழு hypothetical MACROECONOMIC STRESS SCENARIO-வை தாங்க முடியுமான்னு அளக்குது (இயல்பான சந்தை நகர்வுகளின் புள்ளிவிவர percentiles-க்குப் பதிலா, Section 06-ஓட VaR logic-ஐ தீவிர, regulator-வடிவமைத்த scenarios வரை நீட்டிய, ஒரு பரந்த portfolio-உம்-balance-sheet-முழுமைக்குமான solvency கேள்வி).**
 
 Section 08 இவற்றை நேரடியா வேறுபடுத்துது: SA-CCR இந்த module-ஓட Current Exposure/PFE/netting கருத்துகளை (Sections 01-03) ஒரு capital formula-வா முறைப்படுத்துது, CCAR Section 06-ஓட portfolio-risk logic-ஐ hypothetical தீவிர scenarios வரை நீட்டும் ஒரு supervisory stress-testing பயிற்சி — உணர்வுல தொடர்புடையவை (ரெண்டும் கடைசில வங்கி தோற்பதிலிருந்து பாதுகாக்குது) ஆனா உண்மையிலயே வேறு வேறு scopes-ல உண்மையிலயே வேறு விஷயங்களை அளக்குது.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **BCBS** | Basel Committee on Banking Supervision |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCAR** | Comprehensive Capital Analysis and Review |
+| **CCP** | Central Counterparty |
+| **CCR** | Counterparty Credit Risk |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CE** | Current Exposure |
+| **CVA** | Credit Valuation Adjustment |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FRA** | Forward Rate Agreement |
+| **FRTB** | Fundamental Review of the Trading Book |
+| **FX** | Foreign Exchange |
+| **ICE** | Intercontinental Exchange |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IR** | Interest Rate |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **LCH** | London Clearing House (LCH Group) |
+| **MTM** | Mark-to-Market |
+| **NSCC** | National Securities Clearing Corporation |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PFE** | Potential Future Exposure |
+| **PvP** | Payment versus Payment |
+| **SA-CCR** | Standardised Approach for Counterparty Credit Risk |
+| **SIMM** | Standard Initial Margin Model (ISDA) |
+| **UMR** | Uncleared Margin Rules |
+| **USD** | US Dollar (ISO 4217) |
+| **VaR** | Value at Risk |
+<!-- abbreviations-used:end -->
