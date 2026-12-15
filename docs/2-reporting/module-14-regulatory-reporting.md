@@ -390,4 +390,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 15 of 26 · Phase 4: Regulatory Reporting**
+
+← Previous: [Module 13 — Parties, LEIs & Market Infrastructure](../1-capital-markets/module-13-parties-leis.md) · Next: [Module 16 — SFTR Reporting Deep Dive](./module-16-sftr-reporting.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

@@ -749,3 +749,11 @@ Daily Penalty = 9,920,000 x 0.0010 / 100 = CAD 99.20 per day
 | **VM** | Variation Margin |
 | **YTM** | Yield to Maturity |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 3 / 26 · Phase 1: அடிப்படைகள்**
+
+← முந்தையது: [Module 2 — Asset Class → Product → Instrument → Trade](./Module-02-Hierarchy-Tamil.md) · அடுத்தது: [Module 4 — Equity](./Module-04-Equity-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

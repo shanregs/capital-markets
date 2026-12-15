@@ -534,4 +534,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 7 of 26 · Phase 2: Asset Classes, One at a Time**
+
+← Previous: [Module 6 — FX](./module-06-fx.md) · Next: [Module 8 — Rates](./module-08-rates.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

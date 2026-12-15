@@ -500,3 +500,11 @@ Section 9-ஓட diagram இதை நேரடியா சொல்லுத�
 | **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
 | **WTI** | West Texas Intermediate |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 22 / 26 · Phase 5: Derivatives & Cross-Cutting Deep Dives**
+
+← முந்தையது: [Module 19 — Interest Rate Swap (IRS) Deep Dive](./Module-19-IRS-Deep-Dive-Tamil.md) · அடுத்தது: [Module 23 — Forward, Swap & Option Deep Dive](./Module-23-Forward-Swap-Option-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

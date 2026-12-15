@@ -740,4 +740,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 3 of 26 · Phase 1: Foundations**
+
+← Previous: [Module 2 — Asset Class → Product → Instrument → Trade](./module-02-hierarchy.md) · Next: [Module 4 — Equity](./module-04-equity.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

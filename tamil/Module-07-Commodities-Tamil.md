@@ -558,3 +558,11 @@ Section 9a-ஓட table பொது விதியை நேரடியா �
 | **WTI** | West Texas Intermediate |
 | **XAU** | Gold, one troy ounce (ISO 4217 commodity code) |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 7 / 26 · Phase 2: ஒவ்வொரு asset class-ஆ**
+
+← முந்தையது: [Module 6 — FX](./Module-06-FX-Tamil.md) · அடுத்தது: [Module 8 — Rates](./Module-08-Rates-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

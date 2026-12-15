@@ -471,4 +471,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 6 of 26 · Phase 2: Asset Classes, One at a Time**
+
+← Previous: [Module 5 — Fixed Income](./module-05-fixed-income.md) · Next: [Module 7 — Commodities](./module-07-commodities.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

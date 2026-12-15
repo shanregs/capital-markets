@@ -1518,4 +1518,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 26 of 26 · Phase 6: Capstone**
+
+← Previous: [Module 25 — Position Deep Dive](./module-25-position-deep-dive.md) · This is the final step of the path — well done! · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

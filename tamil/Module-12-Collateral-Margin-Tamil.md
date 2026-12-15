@@ -388,3 +388,11 @@ Section 04 இதை உறுதியா சொல்லுது: tri-party c
 | **UMR** | Uncleared Margin Rules |
 | **VM** | Variation Margin |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 13 / 26 · Phase 3: Trade-க்கு அப்புறம்: Valuation, Risk, Collateral, Parties**
+
+← முந்தையது: [Module 11 — Risk & Exposure](./Module-11-Risk-Exposure-Tamil.md) · அடுத்தது: [Module 13 — Parties, LEIs & Market Infrastructure](./Module-13-Parties-LEIs-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

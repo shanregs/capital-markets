@@ -486,4 +486,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 11 of 26 · Phase 3: After the Trade: Valuation, Risk, Collateral & Parties**
+
+← Previous: [Module 15 — Listed Derivatives](./module-15-listed-derivatives.md) · Next: [Module 11 — Risk & Exposure](./module-11-risk-exposure.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

@@ -576,3 +576,11 @@ Section 4-ஓட takeaway இதை நேரடியா சொல்லுத�
 | **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
 | **XOFF** | Off-exchange (MIC-style venue code for OTC trades) |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 19 / 26 · Phase 4: Regulatory Reporting**
+
+← முந்தையது: [Module 18 — UPI, UTI & ANNA-DSB Deep Dive](./Module-18-UPI-UTI-DSB-Tamil.md) · அடுத்தது: [Module 21 — ISDA Product Taxonomy Deep Dive](./Module-21-ISDA-Taxonomy-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

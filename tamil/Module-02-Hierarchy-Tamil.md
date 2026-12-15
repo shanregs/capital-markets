@@ -623,3 +623,11 @@ Net = 997,260 - 997,260 = CAD 0
 | **USD** | US Dollar (ISO 4217) |
 | **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 2 / 26 · Phase 1: அடிப்படைகள்**
+
+← முந்தையது: [Module 1 — Capital Markets Fundamentals](./Module-01-Fundamentals-Tamil.md) · அடுத்தது: [Module 3 — Trade Lifecycle](./Module-03-Trade-Lifecycle-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

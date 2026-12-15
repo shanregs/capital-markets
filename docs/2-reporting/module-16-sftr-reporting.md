@@ -945,4 +945,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 16 of 26 · Phase 4: Regulatory Reporting**
+
+← Previous: [Module 14 — Regulatory Reporting + IT View](./module-14-regulatory-reporting.md) · Next: [Module 17 — UK DMO Reporting Deep Dive](./module-17-dmo-uk-reporting.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

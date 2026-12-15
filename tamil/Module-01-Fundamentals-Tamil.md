@@ -734,3 +734,11 @@ Fixed leg பெருசா இருக்கறதால, இந்த paymen
 | **USD** | US Dollar (ISO 4217) |
 | **YTM** | Yield to Maturity |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 1 / 26 · Phase 1: அடிப்படைகள்**
+
+இதுதான் path-ஓட முதல் படி · அடுத்தது: [Module 2 — Asset Class → Product → Instrument → Trade](./Module-02-Hierarchy-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

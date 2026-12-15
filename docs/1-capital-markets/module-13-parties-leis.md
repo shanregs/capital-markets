@@ -356,4 +356,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 14 of 26 · Phase 3: After the Trade: Valuation, Risk, Collateral & Parties**
+
+← Previous: [Module 12 — Collateral & Margin](./module-12-collateral-margin.md) · Next: [Module 14 — Regulatory Reporting + IT View](../2-reporting/module-14-regulatory-reporting.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

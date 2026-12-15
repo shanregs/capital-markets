@@ -539,3 +539,11 @@ Section 7-ஓட diagram, takeaway இதை நேரடியா சொல்�
 | **WTI** | West Texas Intermediate |
 | **XML** | Extensible Markup Language |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 23 / 26 · Phase 5: Derivatives & Cross-Cutting Deep Dives**
+
+← முந்தையது: [Module 22 — Hedging Deep Dive](./Module-22-Hedging-Spoken-Tamil.md) · அடுத்தது: [Module 24 — Basis Points Deep Dive](./Module-24-Basis-Points-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

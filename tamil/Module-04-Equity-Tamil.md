@@ -554,3 +554,11 @@ Section 9-ஓட table இதை நேரடியா சொல்லுது;
 | **UPI** | Unique Product Identifier |
 | **USD** | US Dollar (ISO 4217) |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 4 / 26 · Phase 2: ஒவ்வொரு asset class-ஆ**
+
+← முந்தையது: [Module 3 — Trade Lifecycle](./Module-03-Trade-Lifecycle-Tamil.md) · அடுத்தது: [Module 5 — Fixed Income](./Module-05-Fixed-Income-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

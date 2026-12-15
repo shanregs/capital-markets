@@ -6,7 +6,7 @@ Modules 4–9 form the **Asset Class Roadmap** — Equity, Fixed Income, FX, Com
 
 Example bank used throughout every module: **Bank Of Toronto** (fictional, for illustration only).
 
-Also see: [**Abbreviations Glossary**](./docs/1-capital-markets/abbreviations.md) ([HTML](./docs/1-capital-markets/abbreviations.html)) — the most commonly used capital markets acronyms (identifiers, market structure, products, rates, valuation, settlement, risk, regulation) in one lookup reference.
+Also see: [**Abbreviations Glossary**](./docs/1-capital-markets/abbreviations.md) ([HTML](./docs/1-capital-markets/abbreviations.html)) — every acronym used across the modules and worked examples (234 in all) in one lookup reference, in 15 sections: (1) Identifiers, (2) Market Structure, (3) Products & Derivatives, (4) Rates & Benchmarks, (5) Pricing & Valuation, (6) Settlement & Clearing, (7) Risk & Margin, (8) Global Regulatory Bodies, (9) Regional Regimes, (10) Organizational, (11) Exchanges & Infrastructure, (12) More Regulators & Bodies, (13) Reporting Terms & Codes (incl. SFTR/EMIR action-type codes), (14) Currencies, Products & Valuation, (15) Systems & Technology. Every module and worked example also ends with an "Abbreviations Used" table expanding the acronyms that appear in it. Spoken-Tamil version: [Abbreviations-Glossary-Tamil](./tamil/Abbreviations-Glossary-Tamil.md).
 
 Also see: [**Systems Landscape**](./docs/1-capital-markets/systems-landscape.md) ([HTML](./docs/1-capital-markets/systems-landscape.html)) — the actual Front/Middle/Back Office systems, data flows, and settlement cycles used in Canada, the US, the UK, and the EU, plus the regulatory bodies in each.
 
@@ -17,6 +17,83 @@ Also see: [**Basis Points Deep Dive**](./docs/1-capital-markets/module-24-basis-
 Also see: [**Position Deep Dive**](./docs/1-capital-markets/module-25-position-deep-dive.md) ([HTML](./docs/1-capital-markets/module-25-position-deep-dive.html)) — what a Position is (vs. a Trade), how it's built across Equity, Fixed Income, FX, Rates, Credit and Commodities, how often it actually changes, how it drives Valuation/MTM/YTM and VaR, and how EMIR/SFTR turn its daily revaluation into a standing regulatory reporting obligation.
 
 Also see: [**Complete OTC Derivative Lifecycle — USD/CAD FX Forward**](./docs/1-capital-markets/module-26-otc-derivative-usd-cad-forward-complete-lifecycle.md) ([HTML](./docs/1-capital-markets/module-26-otc-derivative-usd-cad-forward-complete-lifecycle.html)) — one Bank Of Toronto FX Forward taken through every operational stage at once (Trade Capture → Confirmation → Enrichment → Valuation → MTM → Collateral → Settlement → Regulatory Reporting), system by system and field by field, closing with a suggested microservices/event-driven architecture.
+
+---
+
+<!-- learning-path:start -->
+## Recommended Learning Path
+
+Read the modules in this order. It follows how the modules actually build on each other, so each step only relies on what came before it. The module numbers stay the same; two modules are read out of numeric order: **Module 15** (Listed Derivatives) right after Credit, and **Module 19** (IRS Deep Dive) with the other derivatives deep dives. Each module also ends with *Previous / Next* links that follow this path. Read each worked example straight after its module, and keep the [Abbreviations Glossary](./docs/1-capital-markets/abbreviations.md) open throughout.
+
+### Phase 1 — Foundations
+
+*The vocabulary, the hierarchy every trade sits in, and the nine-stage lifecycle every later module reuses.*
+
+| Step | Module | Read alongside |
+|---:|---|---|
+| 1 | [Module 1 — Capital Markets Fundamentals](./docs/1-capital-markets/module-01-fundamentals.md) | — |
+| 2 | [Module 2 — Asset Class → Product → Instrument → Trade](./docs/1-capital-markets/module-02-hierarchy.md) | — |
+| 3 | [Module 3 — Trade Lifecycle](./docs/1-capital-markets/module-03-trade-lifecycle.md) | — |
+
+### Phase 2 — Asset Classes, One at a Time
+
+*Each asset class through the same eight-part pattern, then Listed Derivatives, which builds on all six.*
+
+| Step | Module | Read alongside |
+|---:|---|---|
+| 4 | [Module 4 — Equity](./docs/1-capital-markets/module-04-equity.md) | [Cash Equity Trade](./examples/Cash_Equity_Trade_Complete_Example.md) |
+| 5 | [Module 5 — Fixed Income](./docs/1-capital-markets/module-05-fixed-income.md) | [Fixed Income Bond](./examples/Fixed_Income_Bond_Complete_Example.md), [Repo / SFT](./examples/Repo_Securities_Financing_Complete_Example.md) |
+| 6 | [Module 6 — FX](./docs/1-capital-markets/module-06-fx.md) | [FX Spot](./examples/FX_Spot_Complete_Example.md), [FX Forward](./examples/FX_Forward_Complete_Example.md), [FX Option](./examples/FX_Option_Complete_USDCAD_Example.md) |
+| 7 | [Module 7 — Commodities](./docs/1-capital-markets/module-07-commodities.md) | [Physical Commodity](./examples/Commodity_Physical_Complete_Example.md), [Commodity Swap](./examples/Commodity_Swap_Complete_Example.md) |
+| 8 | [Module 8 — Rates](./docs/1-capital-markets/module-08-rates.md) | [IRS](./examples/Interest_Rate_Swap_IRS_Complete_Example.md), [FRA](./examples/FRA_Forward_Rate_Agreement_Complete_Example.md), [Cap](./examples/Interest_Rate_Cap_Complete_Example.md), [Floor](./examples/Interest_Rate_Floor_Complete_Example.md), [Collar](./examples/Interest_Rate_Collar_Complete_Example.md), [Swaption](./examples/Swaption_Complete_Example.md), [Cross-Currency Swap](./examples/Cross_Currency_Swap_Complete_Example.md) |
+| 9 | [Module 9 — Credit](./docs/1-capital-markets/module-09-credit.md) | [CDS](./examples/Credit_Default_Swap_CDS_Complete_Example.md) |
+| 10 | [Module 15 — Listed Derivatives](./docs/1-capital-markets/module-15-listed-derivatives.md) *(moved up: builds on Modules 4–9, and Modules 10–12 already use it)* | [Listed Futures & Options](./examples/Listed_Futures_and_Options_Complete_Example.md) |
+
+### Phase 3 — After the Trade: Valuation, Risk, Collateral & Parties
+
+*What a trade is worth, the exposure it creates, the collateral that covers it, and who every party is.*
+
+| Step | Module | Read alongside |
+|---:|---|---|
+| 11 | [Module 10 — Valuation](./docs/1-capital-markets/module-10-valuation.md) | — |
+| 12 | [Module 11 — Risk & Exposure](./docs/1-capital-markets/module-11-risk-exposure.md) | — |
+| 13 | [Module 12 — Collateral & Margin](./docs/1-capital-markets/module-12-collateral-margin.md) | — |
+| 14 | [Module 13 — Parties, LEIs & Market Infrastructure](./docs/1-capital-markets/module-13-parties-leis.md) | [Systems Landscape](./docs/1-capital-markets/systems-landscape.md) |
+
+### Phase 4 — Regulatory Reporting
+
+*The reporting obligations, then one deep dive per regime and identifier standard.*
+
+| Step | Module | Read alongside |
+|---:|---|---|
+| 15 | [Module 14 — Regulatory Reporting + IT View](./docs/2-reporting/module-14-regulatory-reporting.md) | — |
+| 16 | [Module 16 — SFTR Reporting Deep Dive](./docs/2-reporting/module-16-sftr-reporting.md) | — |
+| 17 | [Module 17 — UK DMO Reporting Deep Dive](./docs/2-reporting/module-17-dmo-uk-reporting.md) | — |
+| 18 | [Module 18 — UPI, UTI & ANNA-DSB Deep Dive](./docs/2-reporting/module-18-upi-uti-dsb-deep-dive.md) | — |
+| 19 | [Module 20 — MiFID II / MiFIR Reporting Deep Dive](./docs/2-reporting/module-20-mifid-reporting.md) | — |
+| 20 | [Module 21 — ISDA Product Taxonomy Deep Dive](./docs/2-reporting/module-21-isda-product-taxonomy-deep-dive.md) | — |
+
+### Phase 5 — Derivatives & Cross-Cutting Deep Dives
+
+*Full write-ups of topics the earlier modules introduced: IRS, hedging, the three OTC building blocks, basis points and positions.*
+
+| Step | Module | Read alongside |
+|---:|---|---|
+| 21 | [Module 19 — Interest Rate Swap (IRS) Deep Dive](./docs/1-capital-markets/module-19-interest-rate-swap-deep-dive.md) *(moved here from the reporting group: extends Module 8)* | — |
+| 22 | [Module 22 — Hedging Deep Dive](./docs/1-capital-markets/module-22-hedging-deep-dive.md) | — |
+| 23 | [Module 23 — Forward, Swap & Option Deep Dive](./docs/1-capital-markets/module-23-otc-forward-swap-option-deep-dive.md) | [Equity Total Return Swap](./examples/Equity_Total_Return_Swap_Complete_Example.md) |
+| 24 | [Module 24 — Basis Points Deep Dive](./docs/1-capital-markets/module-24-basis-points-deep-dive.md) | — |
+| 25 | [Module 25 — Position Deep Dive](./docs/1-capital-markets/module-25-position-deep-dive.md) | — |
+
+### Phase 6 — Capstone
+
+*One OTC trade taken through every stage, tying the whole path together.*
+
+| Step | Module | Read alongside |
+|---:|---|---|
+| 26 | [Module 26 — Complete OTC Derivative Lifecycle — USD/CAD FX Forward](./docs/1-capital-markets/module-26-otc-derivative-usd-cad-forward-complete-lifecycle.md) | — |
+
+<!-- learning-path:end -->
 
 ---
 
@@ -59,7 +136,7 @@ Priority column reflects the weighting in the "Priority for My Current Work" tab
 
 | Resource | Markdown | HTML |
 |---|---|---|
-| Abbreviations Glossary — identifiers, market structure, products, rates, valuation, settlement, risk, regulation | [abbreviations.md](./docs/1-capital-markets/abbreviations.md) | [abbreviations.html](./docs/1-capital-markets/abbreviations.html) |
+| Abbreviations Glossary — identifiers, market structure, products, rates, valuation, settlement, risk, regulation, plus exchanges &amp; infrastructure, more regulators &amp; bodies, reporting terms &amp; codes, currencies &amp; products, systems &amp; technology (15 sections) | [abbreviations.md](./docs/1-capital-markets/abbreviations.md) | [abbreviations.html](./docs/1-capital-markets/abbreviations.html) |
 | Systems Landscape — Front/Middle/Back Office systems, data flows &amp; settlement cycles in Canada, US, UK &amp; EU, plus regulators | [systems-landscape.md](./docs/1-capital-markets/systems-landscape.md) | [systems-landscape.html](./docs/1-capital-markets/systems-landscape.html) |
 | Tamil Notes — standalone Tamil-language study notes (Equity, Interest Rate Swap), not part of the numbered curriculum | [tamil/index.md](./tamil/index.md) | [tamil/index.html](./tamil/index.html) |
 

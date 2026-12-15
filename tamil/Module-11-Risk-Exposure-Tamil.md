@@ -370,3 +370,11 @@ Section 08 இவற்றை நேரடியா வேறுபடுத்�
 | **USD** | US Dollar (ISO 4217) |
 | **VaR** | Value at Risk |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 12 / 26 · Phase 3: Trade-க்கு அப்புறம்: Valuation, Risk, Collateral, Parties**
+
+← முந்தையது: [Module 10 — Valuation](./Module-10-Valuation-Tamil.md) · அடுத்தது: [Module 12 — Collateral & Margin](./Module-12-Collateral-Margin-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

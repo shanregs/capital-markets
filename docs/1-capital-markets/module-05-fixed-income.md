@@ -513,4 +513,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 5 of 26 · Phase 2: Asset Classes, One at a Time**
+
+← Previous: [Module 4 — Equity](./module-04-equity.md) · Next: [Module 6 — FX](./module-06-fx.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

@@ -572,4 +572,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 19 of 26 · Phase 4: Regulatory Reporting**
+
+← Previous: [Module 18 — UPI, UTI & ANNA-DSB Deep Dive](./module-18-upi-uti-dsb-deep-dive.md) · Next: [Module 21 — ISDA Product Taxonomy Deep Dive](./module-21-isda-product-taxonomy-deep-dive.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

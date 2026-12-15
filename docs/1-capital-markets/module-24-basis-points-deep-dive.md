@@ -461,4 +461,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 24 of 26 · Phase 5: Derivatives & Cross-Cutting Deep Dives**
+
+← Previous: [Module 23 — Forward, Swap & Option Deep Dive](./module-23-otc-forward-swap-option-deep-dive.md) · Next: [Module 25 — Position Deep Dive](./module-25-position-deep-dive.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

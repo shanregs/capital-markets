@@ -533,3 +533,11 @@ Section 9-ஓட worked diagram இதை வெளிப்படையா ச�
 | **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
 | **UPI** | Unique Product Identifier |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 5 / 26 · Phase 2: ஒவ்வொரு asset class-ஆ**
+
+← முந்தையது: [Module 4 — Equity](./Module-04-Equity-Tamil.md) · அடுத்தது: [Module 6 — FX](./Module-06-FX-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

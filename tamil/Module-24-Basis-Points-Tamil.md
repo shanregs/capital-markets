@@ -477,3 +477,11 @@ Section 9-ஓட "அதே வடிவம், மூணு முறை" diagr
 | **USD** | US Dollar (ISO 4217) |
 | **YTM** | Yield to Maturity |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 24 / 26 · Phase 5: Derivatives & Cross-Cutting Deep Dives**
+
+← முந்தையது: [Module 23 — Forward, Swap & Option Deep Dive](./Module-23-Forward-Swap-Option-Tamil.md) · அடுத்தது: [Module 25 — Position Deep Dive](./Module-25-Position-Spoken-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

@@ -376,7 +376,7 @@ CANADA — CREDIT (CDS) SYSTEMS CHAIN, THE NORTHSTAR RESOURCES INC. TRADE
 7. Why does Section 7 call the OTC-default-with-a-mandatorily-cleared-standardized-slice pattern "worth recognizing as a general truth" rather than a coincidence specific to Credit?
 8. Using Section 9, why does ICE Clear Credit never touch the Northstar Resources Inc. CDS from Section 4, even though it's listed as one of the Back Office systems in Section 9's table?
 
-Answer whenever ready — this closes the **Asset Class Roadmap**. Modules 10-14 (Valuation, Risk &amp; Exposure, Collateral &amp; Margin, Parties/LEIs, Regulatory Reporting) and [Module 15](./module-15-listed-derivatives.md) (Listed Derivatives) build on all six asset classes covered so far.
+Answer whenever ready — this closes the **Asset Class Roadmap**. Modules 10-14 (Valuation, Risk &amp; Exposure, Collateral &amp; Margin, Parties/LEIs, Regulatory Reporting) and [Module 15](./module-15-listed-derivatives.md) (Listed Derivatives) build on all six asset classes covered so far. **Next in the learning path:** [Module 15](./module-15-listed-derivatives.md) (Listed Derivatives), which completes the asset-class phase, then Module 10 (Valuation).
 
 ---
 
@@ -468,6 +468,14 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 | **USD** | US Dollar (ISO 4217) |
 | **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — Step 9 of 26 · Phase 2: Asset Classes, One at a Time**
+
+← Previous: [Module 8 — Rates](./module-08-rates.md) · Next: [Module 15 — Listed Derivatives](./module-15-listed-derivatives.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
 
 ---
 

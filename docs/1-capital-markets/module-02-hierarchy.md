@@ -601,4 +601,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 2 of 26 · Phase 1: Foundations**
+
+← Previous: [Module 1 — Capital Markets Fundamentals](./module-01-fundamentals.md) · Next: [Module 3 — Trade Lifecycle](./module-03-trade-lifecycle.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

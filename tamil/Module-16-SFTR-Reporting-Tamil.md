@@ -950,3 +950,11 @@ Section 11b-ஓட "கவனிக்க வேண்டிய பொறி" �
 | **XML** | Extensible Markup Language |
 | **XSD** | XML Schema Definition |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 16 / 26 · Phase 4: Regulatory Reporting**
+
+← முந்தையது: [Module 14 — Regulatory Reporting + IT View](./Module-14-Regulatory-Reporting-Tamil.md) · அடுத்தது: [Module 17 — UK DMO Reporting Deep Dive](./Module-17-DMO-UK-Reporting-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->
