@@ -532,4 +532,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 25 of 26 · Phase 5: Derivatives & Cross-Cutting Deep Dives**
+
+← Previous: [Module 24 — Basis Points Deep Dive](./module-24-basis-points-deep-dive.md) · Next: [Module 26 — Complete OTC Derivative Lifecycle — USD/CAD FX Forward](./module-26-otc-derivative-usd-cad-forward-complete-lifecycle.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

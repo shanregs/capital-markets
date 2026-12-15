@@ -495,3 +495,11 @@ Section 08 இதை நேரடியா சொல்லுது: FRTB "க�
 | **WTI** | West Texas Intermediate |
 | **YTM** | Yield to Maturity |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 11 / 26 · Phase 3: Trade-க்கு அப்புறம்: Valuation, Risk, Collateral, Parties**
+
+← முந்தையது: [Module 15 — Listed Derivatives](./Module-15-Listed-Derivatives-Tamil.md) · அடுத்தது: [Module 11 — Risk & Exposure](./Module-11-Risk-Exposure-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

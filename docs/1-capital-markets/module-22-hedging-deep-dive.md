@@ -473,4 +473,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 22 of 26 · Phase 5: Derivatives & Cross-Cutting Deep Dives**
+
+← Previous: [Module 19 — Interest Rate Swap (IRS) Deep Dive](./module-19-interest-rate-swap-deep-dive.md) · Next: [Module 23 — Forward, Swap & Option Deep Dive](./module-23-otc-forward-swap-option-deep-dive.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

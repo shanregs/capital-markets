@@ -365,3 +365,11 @@ Section 07-ஓட takeaway இதை Golden Source கட்டமைப்ப�
 | **SEC** | Securities and Exchange Commission |
 | **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 14 / 26 · Phase 3: Trade-க்கு அப்புறம்: Valuation, Risk, Collateral, Parties**
+
+← முந்தையது: [Module 12 — Collateral & Margin](./Module-12-Collateral-Margin-Tamil.md) · அடுத்தது: [Module 14 — Regulatory Reporting + IT View](./Module-14-Regulatory-Reporting-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

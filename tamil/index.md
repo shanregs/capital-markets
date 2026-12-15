@@ -2,6 +2,73 @@
 
 Standalone Tamil-language study notes, written alongside the main [Capital Markets — Self-Paced Learning Path](../index.md). These aren't part of the numbered module curriculum — they're personal notes explaining the same concepts in Tamil, aimed at a Java/Spring backend architect learning Capital Markets from an IT/reporting perspective. Example bank used throughout: **Bank Of Toronto** (fictional, for illustration only).
 
+<!-- learning-path:start -->
+## Recommended Learning Path (கத்துக்கற வரிசை)
+
+Modules-ஐ இந்த வரிசையில படிங்க — ஒவ்வொரு படியும் அதுக்கு முன்னாடி வந்ததை மட்டும்தான் நம்பியிருக்கு. Module numbers மாறல; ரெண்டு modules மட்டும் எண் வரிசைக்கு வெளியே: **Module 15** (Listed Derivatives) Credit முடிஞ்சதும் உடனே, **Module 19** (IRS Deep Dive) மத்த derivatives deep dives-ஓட. ஒவ்வொரு module-ஓட கடைசியிலும் இந்த வரிசைப்படி *முந்தையது / அடுத்தது* links இருக்கு. English worked examples-ஐ முழு வரிசையோட பார்க்க: [English index](../index.md#recommended-learning-path).
+
+### Phase 1 — அடிப்படைகள்
+
+| படி | Module |
+|---:|---|
+| 1 | [Module 1 — Capital Markets Fundamentals](./Module-01-Fundamentals-Tamil.md) |
+| 2 | [Module 2 — Asset Class → Product → Instrument → Trade](./Module-02-Hierarchy-Tamil.md) |
+| 3 | [Module 3 — Trade Lifecycle](./Module-03-Trade-Lifecycle-Tamil.md) |
+
+### Phase 2 — ஒவ்வொரு asset class-ஆ
+
+| படி | Module |
+|---:|---|
+| 4 | [Module 4 — Equity](./Module-04-Equity-Tamil.md) |
+| 5 | [Module 5 — Fixed Income](./Module-05-Fixed-Income-Tamil.md) |
+| 6 | [Module 6 — FX](./Module-06-FX-Tamil.md) |
+| 7 | [Module 7 — Commodities](./Module-07-Commodities-Tamil.md) |
+| 8 | [Module 8 — Rates](./Module-08-Rates-Tamil.md) |
+| 9 | [Module 9 — Credit](./Module-09-Credit-Tamil.md) |
+| 10 | [Module 15 — Listed Derivatives](./Module-15-Listed-Derivatives-Tamil.md) |
+
+### Phase 3 — Trade-க்கு அப்புறம்: Valuation, Risk, Collateral, Parties
+
+| படி | Module |
+|---:|---|
+| 11 | [Module 10 — Valuation](./Module-10-Valuation-Tamil.md) |
+| 12 | [Module 11 — Risk & Exposure](./Module-11-Risk-Exposure-Tamil.md) |
+| 13 | [Module 12 — Collateral & Margin](./Module-12-Collateral-Margin-Tamil.md) |
+| 14 | [Module 13 — Parties, LEIs & Market Infrastructure](./Module-13-Parties-LEIs-Tamil.md) |
+
+### Phase 4 — Regulatory Reporting
+
+| படி | Module |
+|---:|---|
+| 15 | [Module 14 — Regulatory Reporting + IT View](./Module-14-Regulatory-Reporting-Tamil.md) |
+| 16 | [Module 16 — SFTR Reporting Deep Dive](./Module-16-SFTR-Reporting-Tamil.md) |
+| 17 | [Module 17 — UK DMO Reporting Deep Dive](./Module-17-DMO-UK-Reporting-Tamil.md) |
+| 18 | [Module 18 — UPI, UTI & ANNA-DSB Deep Dive](./Module-18-UPI-UTI-DSB-Tamil.md) |
+| 19 | [Module 20 — MiFID II / MiFIR Reporting Deep Dive](./Module-20-MiFID-Reporting-Tamil.md) |
+| 20 | [Module 21 — ISDA Product Taxonomy Deep Dive](./Module-21-ISDA-Taxonomy-Tamil.md) |
+
+### Phase 5 — Derivatives & Cross-Cutting Deep Dives
+
+| படி | Module |
+|---:|---|
+| 21 | [Module 19 — Interest Rate Swap (IRS) Deep Dive](./Module-19-IRS-Deep-Dive-Tamil.md) |
+| 22 | [Module 22 — Hedging Deep Dive](./Module-22-Hedging-Spoken-Tamil.md) |
+| 23 | [Module 23 — Forward, Swap & Option Deep Dive](./Module-23-Forward-Swap-Option-Tamil.md) |
+| 24 | [Module 24 — Basis Points Deep Dive](./Module-24-Basis-Points-Tamil.md) |
+| 25 | [Module 25 — Position Deep Dive](./Module-25-Position-Spoken-Tamil.md) |
+
+### Phase 6 — Capstone
+
+| படி | Module |
+|---:|---|
+| 26 | [Module 26 — Complete OTC Derivative Lifecycle — USD/CAD FX Forward](./Module-26-OTC-Forward-Lifecycle-Tamil.md) |
+
+<!-- learning-path:end -->
+
+---
+
+## எல்லா Tamil notes
+
 | Topic | Relates to | Markdown | HTML |
 |---|---|---|---|
 | Module 1 — Capital Markets Fundamentals (பேச்சுத் தமிழ்: primary/secondary market, buy/sell-side, dealer vs broker, front/middle/back office, exchange vs OTC, settlement, custodian vs CSD, notional & IRS basics) | [Module 1 — Fundamentals](../docs/1-capital-markets/module-01-fundamentals.md) | [Module-01-Fundamentals-Tamil.md](./Module-01-Fundamentals-Tamil.md) | [Module-01-Fundamentals-Tamil.html](./Module-01-Fundamentals-Tamil.html) |

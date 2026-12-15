@@ -533,4 +533,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 23 of 26 · Phase 5: Derivatives & Cross-Cutting Deep Dives**
+
+← Previous: [Module 22 — Hedging Deep Dive](./module-22-hedging-deep-dive.md) · Next: [Module 24 — Basis Points Deep Dive](./module-24-basis-points-deep-dive.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

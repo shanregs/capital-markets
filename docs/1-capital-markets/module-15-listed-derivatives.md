@@ -440,4 +440,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 10 of 26 · Phase 2: Asset Classes, One at a Time**
+
+← Previous: [Module 9 — Credit](./module-09-credit.md) · Next: [Module 10 — Valuation](./module-10-valuation.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

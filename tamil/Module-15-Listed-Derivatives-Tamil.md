@@ -449,3 +449,11 @@ Section 9-ஓட takeaway இதை நேரடியா சொல்லுத�
 | **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
 | **WTI** | West Texas Intermediate |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 10 / 26 · Phase 2: ஒவ்வொரு asset class-ஆ**
+
+← முந்தையது: [Module 9 — Credit](./Module-09-Credit-Tamil.md) · அடுத்தது: [Module 10 — Valuation](./Module-10-Valuation-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

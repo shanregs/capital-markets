@@ -490,3 +490,11 @@ Section 9-ஓட takeaway இதை நேரடியா சொல்லுத�
 | **USD** | US Dollar (ISO 4217) |
 | **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 6 / 26 · Phase 2: ஒவ்வொரு asset class-ஆ**
+
+← முந்தையது: [Module 5 — Fixed Income](./Module-05-Fixed-Income-Tamil.md) · அடுத்தது: [Module 7 — Commodities](./Module-07-Commodities-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

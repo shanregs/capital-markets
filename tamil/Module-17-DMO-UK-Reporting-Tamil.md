@@ -445,3 +445,11 @@ Section 10-ஓட takeaway இதை நேரடியா சொல்லுத
 | **SFTR** | Securities Financing Transactions Regulation |
 | **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 17 / 26 · Phase 4: Regulatory Reporting**
+
+← முந்தையது: [Module 16 — SFTR Reporting Deep Dive](./Module-16-SFTR-Reporting-Tamil.md) · அடுத்தது: [Module 18 — UPI, UTI & ANNA-DSB Deep Dive](./Module-18-UPI-UTI-DSB-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

@@ -399,7 +399,7 @@ CANADA — CREDIT (CDS) SYSTEMS CHAIN, THE NORTHSTAR RESOURCES INC. TRADE
 7.  Section 7, OTC-default-with-a-mandatorily-cleared-standardized-slice pattern-ஐ Credit-க்கு மட்டுமான தற்செயல் என்று சொல்லாம, "பொது உண்மையா அடையாளம் காணத் தகுந்தது"ன்னு ஏன் சொல்லுது?
 8.  Section 9-ஐ வெச்சு, ICE Clear Credit Section 9-ஓட table-ல Back Office systems-ல ஒண்ணாக பட்டியலிடப்பட்டிருந்தாலும், Section 4-ஓட Northstar Resources Inc. CDS-ஐ ஏன் ஒருபோதும் தொடுறதில்ல?
 
-தயாரா இருக்கும்போது பதில் சொல்லுங்க — இத்தோட **Asset Class Roadmap** முடியுது. Modules 10-14 (Valuation, Risk & Exposure, Collateral & Margin, Parties/LEIs, Regulatory Reporting), [Module 15](../docs/1-capital-markets/module-15-listed-derivatives.html) (Listed Derivatives) இதுவரை படிச்ச ஆறு asset classes மேலயும் கட்டுது.
+தயாரா இருக்கும்போது பதில் சொல்லுங்க — இத்தோட **Asset Class Roadmap** முடியுது. Modules 10-14 (Valuation, Risk & Exposure, Collateral & Margin, Parties/LEIs, Regulatory Reporting), [Module 15](../docs/1-capital-markets/module-15-listed-derivatives.html) (Listed Derivatives) இதுவரை படிச்ச ஆறு asset classes மேலயும் கட்டுது. **Learning path-ல அடுத்தது:** [Module 15](./Module-15-Listed-Derivatives-Tamil.md) (Listed Derivatives) — asset-class phase-ஐ முடிக்குது; அப்புறம் Module 10 (Valuation).
 
 ---
 
@@ -491,3 +491,11 @@ Section 9-ஓட takeaway இதை நேரடியா சொல்லுத�
 | **USD** | US Dollar (ISO 4217) |
 | **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 9 / 26 · Phase 2: ஒவ்வொரு asset class-ஆ**
+
+← முந்தையது: [Module 8 — Rates](./Module-08-Rates-Tamil.md) · அடுத்தது: [Module 15 — Listed Derivatives](./Module-15-Listed-Derivatives-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

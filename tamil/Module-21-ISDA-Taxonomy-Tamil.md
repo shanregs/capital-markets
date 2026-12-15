@@ -402,3 +402,11 @@ Section 8-ஓட product-master diagram, takeaway ரெண்டும் இ�
 | **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
 | **XML** | Extensible Markup Language |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 20 / 26 · Phase 4: Regulatory Reporting**
+
+← முந்தையது: [Module 20 — MiFID II / MiFIR Reporting Deep Dive](./Module-20-MiFID-Reporting-Tamil.md) · அடுத்தது: [Module 19 — Interest Rate Swap (IRS) Deep Dive](./Module-19-IRS-Deep-Dive-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

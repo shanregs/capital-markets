@@ -412,3 +412,11 @@ Section 7-ஓட takeaway, Section 5-ஓட புள்ளியை முழ�
 | **USD** | US Dollar (ISO 4217) |
 | **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 18 / 26 · Phase 4: Regulatory Reporting**
+
+← முந்தையது: [Module 17 — UK DMO Reporting Deep Dive](./Module-17-DMO-UK-Reporting-Tamil.md) · அடுத்தது: [Module 20 — MiFID II / MiFIR Reporting Deep Dive](./Module-20-MiFID-Reporting-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

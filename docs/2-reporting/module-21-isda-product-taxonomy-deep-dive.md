@@ -406,4 +406,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 20 of 26 · Phase 4: Regulatory Reporting**
+
+← Previous: [Module 20 — MiFID II / MiFIR Reporting Deep Dive](./module-20-mifid-reporting.md) · Next: [Module 19 — Interest Rate Swap (IRS) Deep Dive](../1-capital-markets/module-19-interest-rate-swap-deep-dive.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

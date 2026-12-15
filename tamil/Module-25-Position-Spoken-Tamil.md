@@ -541,3 +541,11 @@ Section 11-ஓட "trade-level reporting vs. position-level reporting" diagram, 
 | **WTI** | West Texas Intermediate |
 | **YTM** | Yield to Maturity |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 25 / 26 · Phase 5: Derivatives & Cross-Cutting Deep Dives**
+
+← முந்தையது: [Module 24 — Basis Points Deep Dive](./Module-24-Basis-Points-Tamil.md) · அடுத்தது: [Module 26 — Complete OTC Derivative Lifecycle — USD/CAD FX Forward](./Module-26-OTC-Forward-Lifecycle-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

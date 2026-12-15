@@ -1549,3 +1549,11 @@ Section 33-ஓட microservices decomposition-உம் Section 34-ஓட event-
 | **VALU** | Valuation update (report action type) |
 | **VM** | Variation Margin |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 26 / 26 · Phase 6: Capstone**
+
+← முந்தையது: [Module 25 — Position Deep Dive](./Module-25-Position-Spoken-Tamil.md) · இதுதான் path-ஓட கடைசி படி — வாழ்த்துக்கள்! · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

@@ -405,4 +405,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 18 of 26 · Phase 4: Regulatory Reporting**
+
+← Previous: [Module 17 — UK DMO Reporting Deep Dive](./module-17-dmo-uk-reporting.md) · Next: [Module 20 — MiFID II / MiFIR Reporting Deep Dive](./module-20-mifid-reporting.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

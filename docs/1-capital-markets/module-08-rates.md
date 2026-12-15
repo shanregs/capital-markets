@@ -529,4 +529,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 8 of 26 · Phase 2: Asset Classes, One at a Time**
+
+← Previous: [Module 7 — Commodities](./module-07-commodities.md) · Next: [Module 9 — Credit](./module-09-credit.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

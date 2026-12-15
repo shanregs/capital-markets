@@ -445,4 +445,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 17 of 26 · Phase 4: Regulatory Reporting**
+
+← Previous: [Module 16 — SFTR Reporting Deep Dive](./module-16-sftr-reporting.md) · Next: [Module 18 — UPI, UTI & ANNA-DSB Deep Dive](./module-18-upi-uti-dsb-deep-dive.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

@@ -736,4 +736,12 @@ Every abbreviation that appears in this module, expanded. For what each one mean
 
 ---
 
+<!-- learning-path-nav:start -->
+**Learning path — Step 1 of 26 · Phase 1: Foundations**
+
+This is the first step of the path · Next: [Module 2 — Asset Class → Product → Instrument → Trade](./module-02-hierarchy.md) → · [Full learning path](../../index.md#recommended-learning-path)
+<!-- learning-path-nav:end -->
+
+---
+
 [← Back to Index](../../index.md)

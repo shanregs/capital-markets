@@ -396,3 +396,11 @@ Section 08 இதை நேரடியா சொல்லுது: regulators 
 | **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
 | **XML** | Extensible Markup Language |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 15 / 26 · Phase 4: Regulatory Reporting**
+
+← முந்தையது: [Module 13 — Parties, LEIs & Market Infrastructure](./Module-13-Parties-LEIs-Tamil.md) · அடுத்தது: [Module 16 — SFTR Reporting Deep Dive](./Module-16-SFTR-Reporting-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->

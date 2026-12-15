@@ -405,3 +405,11 @@ Cross-Currency Swap [Module 8](../docs/1-capital-markets/module-08-rates.html)-�
 | **UPI** | Unique Product Identifier |
 | **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
 <!-- abbreviations-used:end -->
+
+---
+
+<!-- learning-path-nav:start -->
+**Learning path — படி 21 / 26 · Phase 5: Derivatives & Cross-Cutting Deep Dives**
+
+← முந்தையது: [Module 21 — ISDA Product Taxonomy Deep Dive](./Module-21-ISDA-Taxonomy-Tamil.md) · அடுத்தது: [Module 22 — Hedging Deep Dive](./Module-22-Hedging-Spoken-Tamil.md) → · [முழு learning path](./index.md)
+<!-- learning-path-nav:end -->
