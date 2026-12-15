@@ -875,4 +875,74 @@ Per Section 11b's "watch the trap" note, the naive guess of EUR 54,000,000 (108%
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **AIF** | Alternative Investment Fund |
+| **BIS** | Bank for International Settlements |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **COLU** | Collateral update (report action type) |
+| **CORR** | Correction (report action type) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **DBV** | Delivery by Value |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EROR** | Error (report action type) |
+| **ESCB** | European System of Central Banks |
+| **ESMA** | European Securities and Markets Authority |
+| **ETRM** | Early termination (report action type) |
+| **EUR** | Euro (ISO 4217) |
+| **FC** | Financial Counterparty (EMIR) |
+| **FCA** | Financial Conduct Authority |
+| **FSB** | Financial Stability Board |
+| **GBP** | Pound Sterling (ISO 4217) |
+| **GC** | General Collateral |
+| **IM** | Initial Margin |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **ISO** | International Organization for Standardization |
+| **JGB** | Japanese Government Bond |
+| **JPY** | Japanese Yen (ISO 4217) |
+| **LEI** | Legal Entity Identifier |
+| **LSEG** | London Stock Exchange Group |
+| **LTV** | Loan-to-Value |
+| **MARU** | Margin update (report action type) |
+| **MGLD** | Margin Lending (SFTR Type of SFT) |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MODI** | Modification (report action type) |
+| **MTM** | Mark-to-Market |
+| **NEWT** | New (report action type) |
+| **NFC** | Non-Financial Counterparty (EMIR; NFC+ / NFC- = above / below the clearing threshold) |
+| **OTC** | Over-the-Counter |
+| **POSC** | Position component (report action type) |
+| **REFIT** | Regulatory Fitness and Performance Programme (as in "EMIR REFIT") |
+| **REUU** | Reuse update (report action type) |
+| **RTS** | Regulatory Technical Standards |
+| **S&P** | Standard & Poor's |
+| **SBSC** | Sell-Buy Back / Buy-Sell Back (SFTR Type of SFT) |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SLEB** | Securities Lending / Borrowing (SFTR Type of SFT) |
+| **SOFR** | Secured Overnight Financing Rate |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **TR** | Trade Repository |
+| **UCITS** | Undertakings for Collective Investment in Transferable Securities |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **VALU** | Valuation update (report action type) |
+| **VM** | Variation Margin |
+| **XML** | Extensible Markup Language |
+| **XSD** | XML Schema Definition |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

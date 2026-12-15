@@ -553,4 +553,52 @@ Both legs still get independently calculated off that quarter's CORRA reset — 
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **ABS** | Asset-Backed Security |
+| **ADR** | American Depositary Receipt |
+| **ANNA** | Association of National Numbering Agencies |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDX** | Credit Default Swap Index (Markit CDX) |
+| **CFI** | Classification of Financial Instruments (ISO 10962) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CLO** | Collateralized Loan Obligation |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CP** | Commercial Paper |
+| **CPMI** | Committee on Payments and Market Infrastructures |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DSB** | Derivatives Service Bureau (ANNA-DSB) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **ETF** | Exchange-Traded Fund |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **GDR** | Global Depositary Receipt |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **ISIN** | International Securities Identification Number |
+| **ISO** | International Organization for Standardization |
+| **MBS** | Mortgage-Backed Security |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTM** | Mark-to-Market |
+| **NASDAQ** | National Association of Securities Dealers Automated Quotations |
+| **NDF** | Non-Deliverable Forward |
+| **OTC** | Over-the-Counter |
+| **S&P** | Standard & Poor's |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **TRS** | Total Return Swap |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

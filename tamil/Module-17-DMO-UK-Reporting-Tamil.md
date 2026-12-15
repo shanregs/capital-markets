@@ -420,3 +420,28 @@ Section 9-ஓட takeaway இதை நேரடியா சொல்லுத�
 **8. ஏன்னா gilts T+1-ல settle ஆகுது, UK equities இன்னும் T+2-ல (அக்டோபர் 2027-ல மட்டுமே T+1-க்கு நகர இலக்கு) — ஒவ்வொரு UK trade-க்கும் "+1"-ஐ hard-code பண்ற system, அந்த 2027 மாற்றம் உண்மையில நடக்கும் வரை ஒவ்வொரு UK equity trade-க்கும் தவறான settlement தேதியை கணக்கிடும், சரியா [systems-landscape](../docs/1-capital-markets/systems-landscape.html) §3 ஏற்கனவே எச்சரிக்கற சந்தை-வாரியா, asset-class-வாரியா பொறி.**
 
 Section 10-ஓட takeaway இதை நேரடியா சொல்லுது, ஒரு உலகளாவிய settlement-offset அனுமானம் அதே சந்தைக்குள் வெவ்வேறு asset classes முழுக்க பொருத்தப்பட்ட நிமிஷமே உடையுதுன்னு [systems-landscape](../docs/1-capital-markets/systems-landscape.html) §3-ல இருந்து அதே அடிப்படை எச்சரிக்கையை மேற்கோள் காட்டி.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **CSD** | Central Securities Depository |
+| **DMO** | Debt Management Office (UK) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FCA** | Financial Conduct Authority |
+| **GBP** | Pound Sterling (ISO 4217) |
+| **GEMM** | Gilt-Edged Market Maker |
+| **ISIN** | International Securities Identification Number |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **NCA** | National Competent Authority (in UK DMO auctions: Non-Competitive Allotment) |
+| **OTC** | Over-the-Counter |
+| **PAOF** | Post Auction Option Facility |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+<!-- abbreviations-used:end -->

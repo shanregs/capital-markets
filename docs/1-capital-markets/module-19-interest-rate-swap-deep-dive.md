@@ -354,4 +354,39 @@ Cross-Currency Swap sits outside [Module 8](./module-08-rates.md)'s five-product
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **ANNA** | Association of National Numbering Agencies |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDOR** | Canadian Dollar Offered Rate |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **DMO** | Debt Management Office (UK) |
+| **DSB** | Derivatives Service Bureau (ANNA-DSB) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **IRS** | Interest Rate Swap |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **LIBOR** | London Interbank Offered Rate |
+| **OIS** | Overnight Index Swap |
+| **RFR** | Risk-Free Rate |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SOFR** | Secured Overnight Financing Rate |
+| **SONIA** | Sterling Overnight Index Average |
+| **€STR** | Euro Short-Term Rate |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **UPI** | Unique Product Identifier |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

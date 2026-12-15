@@ -1150,3 +1150,43 @@ Regulatory Data
 ## 27. One-Line Summary
 
 Equity என்பது company ownership-ன் ஒரு பகுதி; backend system-ல் ஒரு equity trade-ஐ புரிந்து கொள்ள Instrument → Order → Execution → Trade → Clearing → T+1 Settlement → Position → CAD/USD Valuation → P&L → Corporate Actions → Reporting என்ற flow-ஐ புரிந்து கொண்டால் போதும்.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Page-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த page-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **ATS** | Alternative Trading System |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CNS** | Continuous Net Settlement |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EMS** | Execution Management System |
+| **FX** | Foreign Exchange |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **MTM** | Mark-to-Market |
+| **NASDAQ** | National Association of Securities Dealers Automated Quotations |
+| **NYSE** | New York Stock Exchange |
+| **OMS** | Order Management System |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **S&P** | Standard & Poor's |
+| **SEDOL** | Stock Exchange Daily Official List |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **TRS** | Total Return Swap |
+| **TSX** | Toronto Stock Exchange |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+<!-- abbreviations-used:end -->

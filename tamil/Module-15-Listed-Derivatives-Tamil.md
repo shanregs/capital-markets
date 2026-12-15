@@ -387,3 +387,65 @@ Masthead-ஓட சட்டகமும் Section 1-3-ஓட வாதங்�
 **8. ஏன்னா SXF future execution-ஓட நொடியிலேயே CDCC வழியா centrally cleared (Section 1-ஓட Novation-at-Execution, Section 9-ல Canada-க்கு மறுபடி சொல்லப்பட்டது) — MI 96-101-ஓட Trade Repository கடமை இல்லன்னா மறைவாவே இருக்கற OTC derivative risk-க்கு regulators-க்கு பார்வை தரவே இருக்கு; ஒரு CDCC-cleared listed future அந்த அர்த்தத்துல ஒருபோதும் மறைவானது இல்ல: ஒவ்வொரு position-ஓட முழுமையான, மையப்படுத்தப்பட்ட record-ஐ CDCC தானே ஏற்கனவே வெச்சிருக்கு. Clear ஆகாத CAD IRS-க்கு அப்படி ஒரு மைய record இல்ல, MI 96-101 மூட இருக்கற இடைவெளி சரியா அதுதான். SXF trade-க்கு Trade Repository-க்குப் பதிலா, CIRO-ஓட சொந்த market/trade surveillance செயல்பாடு regulatory மேற்பார்வையை வழங்குது.**
 
 Section 9-ஓட takeaway இதை நேரடியா சொல்லுது, EMIR-ஓட கட்டாய-clearing இயந்திரம் இங்க "அர்த்தமற்றது"ங்கற Section 8-ஓட கவனிப்புக்குத் திரும்பி — Canada-ஓட சொந்த OTC trade-reporting regime-க்கும் அதே தர்க்கம் பொருந்துது: ஒரு தேசிய CCP (CDCC) வழியா central clearing ஒவ்வொரு MX-listed product-க்கும் ஏற்கனவே மூடிவிடற அதே பார்வை இடைவெளியைத்தான் அது இலக்கு வைக்குது.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CHAPS** | Clearing House Automated Payment System |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CTD** | Cheapest to Deliver |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DMA** | Direct Market Access |
+| **DMO** | Debt Management Office (UK) |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EMS** | Execution Management System |
+| **EUR** | Euro (ISO 4217) |
+| **FCA** | Financial Conduct Authority |
+| **FMI** | Financial Market Infrastructure |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **HKEX** | Hong Kong Exchanges and Clearing |
+| **HKMA** | Hong Kong Monetary Authority |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **LVTS** | Large Value Transfer System |
+| **MI** | Multilateral Instrument (Canadian securities rule, e.g. MI 96-101) |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MX** | Montréal Exchange |
+| **OCC** | Options Clearing Corporation |
+| **OMS** | Order Management System |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **S&P** | Standard & Poor's |
+| **SEC** | Securities and Exchange Commission |
+| **SFC** | Securities and Futures Commission (Hong Kong) |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SPAN** | Standard Portfolio Analysis of Risk |
+| **SRO** | Self-Regulatory Organization |
+| **SXF** | S&P/TSX 60 Index Standard Futures |
+| **TMX** | TMX Group |
+| **TR** | Trade Repository |
+| **TSX** | Toronto Stock Exchange |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **WTI** | West Texas Intermediate |
+<!-- abbreviations-used:end -->

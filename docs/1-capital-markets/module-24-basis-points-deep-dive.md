@@ -420,4 +420,45 @@ Section 9's "the same shape, three times over" diagram states this formula expli
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **BoE** | Bank of England |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CS01** | Credit Spread 01 |
+| **DCF** | Discounted Cash Flow |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **ECB** | European Central Bank |
+| **EMIR** | European Market Infrastructure Regulation |
+| **ESMA** | European Securities and Markets Authority |
+| **ETF** | Exchange-Traded Fund |
+| **FOMC** | Federal Open Market Committee |
+| **FX** | Foreign Exchange |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **JPY** | Japanese Yen (ISO 4217) |
+| **MER** | Management Expense Ratio |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTM** | Mark-to-Market |
+| **OTC** | Over-the-Counter |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SOFR** | Secured Overnight Financing Rate |
+| **SONIA** | Sterling Overnight Index Average |
+| **€STR** | Euro Short-Term Rate |
+| **USD** | US Dollar (ISO 4217) |
+| **YTM** | Yield to Maturity |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

@@ -506,3 +506,36 @@ Section 6-ஓட exposure-profile diagram இந்த ரெண்டு பா
 **8. இல்ல — Transaction Type = OPTION மட்டும் asset class-ஐ சொல்லாது, ஏன்னா ஐந்து asset classes ஒவ்வொண்ணுக்கும் தன் சொந்த Option மாறுபாடு உண்டு (FX Option, Commodity Option, Swaption, Equity Option; Credit-ஓடது தனி standalone இல்லாம CDS-க்குள்ள பதிக்கப்பட்டது). அதைச் சொல்லுவது taxonomy path-ஓட முதல் level, Asset Class, Base Product, Sub-Product-உடன் சேர்த்து படிக்கப்படுவது — ISDA Product Taxonomy Deep Dive-ஓட Section 2 ஏற்கனவே நாலு-level hierarchy-ஓட எந்த ஒரு level-உம் தனியா போதாதுன்னு சொன்ன அதே புள்ளி.**
 
 Section 7-ஓட diagram, takeaway இதை நேரடியா சொல்லுது, Transaction Type தனியா asset classes முழுக்க தெளிவில்லாதது என்ற ISDA Product Taxonomy Deep Dive-ஓட புள்ளியை cross-reference பண்ணி.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **DvP** | Delivery versus Payment |
+| **FpML** | Financial products Markup Language |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **IR** | Interest Rate |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **MTM** | Mark-to-Market |
+| **OCC** | Options Clearing Corporation |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PFE** | Potential Future Exposure |
+| **TRS** | Total Return Swap |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **WTI** | West Texas Intermediate |
+| **XML** | Extensible Markup Language |
+<!-- abbreviations-used:end -->

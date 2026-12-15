@@ -689,3 +689,63 @@ Daily Penalty = 9,920,000 x 0.0010 / 100 = CAD 99.20 per day
 **10. `NEW` → `AFFIRMED` → `MATCHED` → `SETTLED` → `RECONCILED`.**
 
 இது Section 1 stage வரிசையை நேரடியா பின்பற்றுது: Trade Capture `NEW` set பண்ணுது (Sec 3); counterparty ஒத்துக்கிட்டதும் Confirmation `AFFIRMED` தருது (Sec 4); அப்புறம் Matching, ரெண்டு தனித்தனியா key பண்ணின records-உம் ஒத்துப்போகுதுன்னு `MATCHED` உறுதிப்படுத்துது (Sec 5); Settlement T+2-ல அதை `SETTLED` ஆக்குது (Sec 7); end-of-day tie-out கடைசியா `RECONCILED`-ல இறக்குது (Sec 8) — Section 10-ஓட end-to-end timeline-ல நடந்தது இதேதான்.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **AECO** | Alberta Energy Company (AECO-C hub) |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CGB** | Ten-Year Government of Canada Bond Futures |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CLS** | Continuous Linked Settlement |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CNS** | Continuous Net Settlement |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSD** | Central Securities Depository |
+| **CSDR** | Central Securities Depositories Regulation |
+| **CTM** | Central Trade Manager (DTCC) |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **DvP** | Delivery versus Payment |
+| **EBS** | Electronic Broking Services |
+| **EMS** | Execution Management System |
+| **FIX** | Financial Information eXchange (protocol) |
+| **FpML** | Financial products Markup Language |
+| **FX** | Foreign Exchange |
+| **ICE** | Intercontinental Exchange |
+| **IM** | Initial Margin |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **ISIN** | International Securities Identification Number |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **LSEG** | London Stock Exchange Group |
+| **MTM** | Mark-to-Market |
+| **MX** | Montréal Exchange |
+| **NGX** | Natural Gas Exchange |
+| **OMS** | Order Management System |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PvP** | Payment versus Payment |
+| **SWIFT** | Society for Worldwide Interbank Financial Telecommunication |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **TIW** | Trade Information Warehouse |
+| **UMIR** | Universal Market Integrity Rules |
+| **UPI** | Unique Product Identifier |
+| **UTC** | Coordinated Universal Time |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **VaR** | Value at Risk |
+| **VM** | Variation Margin |
+| **YTM** | Yield to Maturity |
+<!-- abbreviations-used:end -->

@@ -463,3 +463,40 @@ Section 8-ஓட takeaway இதை வெளிப்படையா சொல�
 **8. ஏன்னா hedge accounting-உம் clearing விலக்குகளும் trade inception-ல பிடிக்கப்பட்ட **முறையான ஆவணப்படுத்தலை** கோருது — ஒரு hedge designation, குறிப்பிட்ட hedged item-க்கு ஆவணப்படுத்தப்பட்ட இணைப்பு, effectiveness-testing data — trade-ஓட P&L ஏதோ ஒரு மற்ற position-க்கு எதிரா நகருதுங்கறது மட்டுமில்ல. அந்த ஆவணப்படுத்தலை ஒருபோதும் பிடிக்காத system, பொருளாதார ரீதியா சரியான hedge-ஐ accounting, regulatory நோக்கங்களுக்கு ஒரு எளிய ஊக trade-ஆ நடத்த விட்டுடும்.**
 
 Section 9-ஓட diagram இதை நேரடியா சொல்லுது: பொருளாதார hedging-உம் முறையான hedge designation-உம் ரெண்டு வேறு உண்மைகள், ரெண்டாவது மட்டுமே accounting/regulatory சிகிச்சையை மாற்றுது.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **ALM** | Asset-Liability Management |
+| **ASC** | Alberta Securities Commission (in accounting context: Accounting Standards Codification, e.g. ASC 820) |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **ESMA** | European Securities and Markets Authority |
+| **FASB** | Financial Accounting Standards Board |
+| **FX** | Foreign Exchange |
+| **IFRS** | International Financial Reporting Standards |
+| **IR** | Interest Rate |
+| **ISDA** | International Swaps and Derivatives Association |
+| **ISIN** | International Securities Identification Number |
+| **NFC** | Non-Financial Counterparty (EMIR; NFC+ / NFC- = above / below the clearing threshold) |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **S&P** | Standard & Poor's |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **WTI** | West Texas Intermediate |
+<!-- abbreviations-used:end -->

@@ -500,4 +500,37 @@ Section 7's diagram and takeaway state this directly, cross-referencing the ISDA
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **DvP** | Delivery versus Payment |
+| **FpML** | Financial products Markup Language |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **IR** | Interest Rate |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **MTM** | Mark-to-Market |
+| **OCC** | Options Clearing Corporation |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PFE** | Potential Future Exposure |
+| **TRS** | Total Return Swap |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **WTI** | West Texas Intermediate |
+| **XML** | Extensible Markup Language |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

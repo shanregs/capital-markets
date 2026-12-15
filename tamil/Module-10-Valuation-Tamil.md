@@ -451,3 +451,47 @@ Section 07-ஓட takeaway இந்த விகிதாசாரத்தை 
 **7. அவை ரெண்டு *தொடர்புடைய* ஆனா உண்மையிலயே *வேறுபட்ட* பிரச்சனைகளைத் தீர்க்குது: IFRS 13, balance sheet-ல என்ன எண் தோன்றணும், financial statements-ஐ படிக்கறவர் அதை எவ்வளவு நம்பணும்ங்கறதைப் பத்தி கவலைப்படுது (வெளி financial-reporting/disclosure கவலை); BCBS FRTB, சரிபார்க்க கடினமான ஒரு valuation தவறா போகும் risk-க்கு எதிரா ஒரு வங்கி எவ்வளவு regulatory CAPITAL வெச்சிருக்கணும்ங்கறதைப் பத்தி கவலைப்படுது (உள், வங்கியின் prudential-பாதுகாப்பு கவலை).**
 
 Section 08 இதை நேரடியா சொல்லுது: FRTB "குறைவான observable, சரிபார்க்க கடினமான valuations உள்ள positions வெச்சிருக்கற வங்கிகளை... வெளிப்படையா தண்டிக்குது" — IFRS 13 balance-sheet வெளிப்படைத்தன்மைக்கு பயன்படுத்தற அதே Level 1/2/3 observability கருத்தை, BCBS முற்றிலும் வேற நோக்கத்துக்கு (ஒரு வங்கி எவ்வளவு இழப்பை உறிஞ்சும் capital வெச்சிருக்கணும்) மறுபயன்படுத்துது, இதனாலதான் Section 08-ஓட takeaway இந்த module-ஐ ஏதோ ஒரு துறைக்கு மட்டும் சேராம trading-உம் financial-reporting-உம் சந்திக்கற இடத்துல இருக்கற முதல் ஒண்ணா குறிக்குது.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **ASC** | Alberta Securities Commission (in accounting context: Accounting Standards Codification, e.g. ASC 820) |
+| **BCBS** | Basel Committee on Banking Supervision |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **DCF** | Discounted Cash Flow |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FASB** | Financial Accounting Standards Board |
+| **FRA** | Forward Rate Agreement |
+| **FRTB** | Fundamental Review of the Trading Book |
+| **FX** | Foreign Exchange |
+| **GAAP** | Generally Accepted Accounting Principles |
+| **IASB** | International Accounting Standards Board |
+| **IFRS** | International Financial Reporting Standards |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IPV** | Independent Price Verification |
+| **IR** | Interest Rate |
+| **IRS** | Interest Rate Swap |
+| **MTM** | Mark-to-Market |
+| **NPV** | Net Present Value |
+| **NYSE** | New York Stock Exchange |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PV** | Present Value |
+| **S&P** | Standard & Poor's |
+| **SEC** | Securities and Exchange Commission |
+| **USD** | US Dollar (ISO 4217) |
+| **WTI** | West Texas Intermediate |
+| **YTM** | Yield to Maturity |
+<!-- abbreviations-used:end -->

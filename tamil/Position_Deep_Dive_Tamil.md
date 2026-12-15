@@ -360,3 +360,28 @@ Position Engine
 5.  மற்ற assumptions மாறாமல் இருந்தால், Position Size இரட்டிப்பானால் Dollar DV01-ம் தோராயமாக இரட்டிப்பாகும்.
 6.  Trade Clock என்பது Position Quantity மாற்றத்தையும், Market Clock என்பது Valuation மாற்றத்தையும், Event Clock என்பது Corporate அல்லது Contractual Event-களால் ஏற்படும் மாற்றத்தையும் குறிக்கிறது.
 7.  தவறான Position downstream Valuation, P&L, Risk மற்றும் Regulatory Reporting ஆகிய அனைத்தையும் பாதிக்கக்கூடும்.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Page-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த page-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FX** | Foreign Exchange |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MTM** | Mark-to-Market |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **USD** | US Dollar (ISO 4217) |
+| **VaR** | Value at Risk |
+| **YTM** | Yield to Maturity |
+<!-- abbreviations-used:end -->

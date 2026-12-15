@@ -420,4 +420,29 @@ Section 10's takeaway states this directly, citing the exact same underlying war
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CSD** | Central Securities Depository |
+| **DMO** | Debt Management Office (UK) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FCA** | Financial Conduct Authority |
+| **GBP** | Pound Sterling (ISO 4217) |
+| **GEMM** | Gilt-Edged Market Maker |
+| **ISIN** | International Securities Identification Number |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **NCA** | National Competent Authority (in UK DMO auctions: Non-Competitive Allotment) |
+| **OTC** | Over-the-Counter |
+| **PAOF** | Post Auction Option Facility |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

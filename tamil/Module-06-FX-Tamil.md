@@ -433,3 +433,60 @@ Section 8 இதை வெளிப்படையா "outsized relevance"-ன�
 **8. ஏன்னா மறுபயன்படுத்த CSD leg இல்ல — FX-க்கு security இல்ல (Section 3), அதனால reporting system சுட்டிக்காட்ட book-entry movement இல்லவே இல்ல; CLS-ஓட PvP confirmation தான் முழு settlement record, CDSX-பாணி event-ஓட ஒரு மாறுபாடு இல்ல.**
 
 Section 9-ஓட takeaway இதை நேரடியா சொல்லுது: Equity-யும் Fixed Income-உம் security leg-க்கு CSD (CDSX) வழியா route ஆகுது, ஆனா FX-ஓட back office அமைப்பு ரீதியா வேறு — CLS-ஓட PvP mechanism *தான்* முழு back office, Lynx அதுக்கு கீழே domestic CAD payment rail-ஐ மட்டும் தருது. ஒவ்வொரு settled trade-க்கும் அதுக்குரிய CSD movement இருக்குன்னு கருதற reporting system, FX trade-க்கு சுட்டிக்காட்ட எதுவும் இல்லாம இருக்கும்; equity/bond model-ஓட parameterized பதிப்பா இல்லாம, FX-க்கு உண்மையிலயே தனி settlement-event model தேவை.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **BIS** | Bank for International Settlements |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CLS** | Continuous Linked Settlement |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DMO** | Debt Management Office (UK) |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DvP** | Delivery versus Payment |
+| **EBS** | Electronic Broking Services |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FCA** | Financial Conduct Authority |
+| **FMI** | Financial Market Infrastructure |
+| **FX** | Foreign Exchange |
+| **GTR** | Global Trade Repository (DTCC) |
+| **HKMA** | Hong Kong Monetary Authority |
+| **ICE** | Intercontinental Exchange |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **ISO** | International Organization for Standardization |
+| **JPY** | Japanese Yen (ISO 4217) |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **MI** | Multilateral Instrument (Canadian securities rule, e.g. MI 96-101) |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **NDF** | Non-Deliverable Forward |
+| **NSCC** | National Securities Clearing Corporation |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PvP** | Payment versus Payment |
+| **SEDOL** | Stock Exchange Daily Official List |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SRO** | Self-Regulatory Organization |
+| **SWIFT** | Society for Worldwide Interbank Financial Telecommunication |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->

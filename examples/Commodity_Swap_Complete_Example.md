@@ -239,3 +239,34 @@ Commodity price risk (jet fuel, via Brent) → Commodity Swap → Fixed cost cer
 ```
 
 This mirrors the [IRS example](./Interest_Rate_Swap_IRS_Complete_Example.md)'s risk-transformation model exactly — only the underlying reference (Brent Crude instead of CORRA) has changed.
+
+---
+
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Example
+
+Every abbreviation that appears in this example, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../docs/1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DCF** | Discounted Cash Flow |
+| **EMIR** | European Market Infrastructure Regulation |
+| **ICE** | Intercontinental Exchange |
+| **IM** | Initial Margin |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **MTM** | Mark-to-Market |
+| **OTC** | Over-the-Counter |
+| **PV** | Present Value |
+| **SEDOL** | Stock Exchange Daily Official List |
+| **SIMM** | Standard Initial Margin Model (ISDA) |
+| **UMR** | Uncleared Margin Rules |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **VM** | Variation Margin |
+<!-- abbreviations-used:end -->

@@ -259,3 +259,39 @@ Cash uncertainty (share price today) → Cash Equity Trade → Real ownership, r
 ```
 
 Compare this to every derivative example in this folder: a cash trade doesn't *transform* or *hedge* risk the way a derivative does — it simply **transfers ownership**, in full, right now.
+
+---
+
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Example
+
+Every abbreviation that appears in this example, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../docs/1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CCP** | Central Counterparty |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DTC** | Depository Trust Company |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **IM** | Initial Margin |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **MIC** | Market Identifier Code (ISO 10383) |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTM** | Mark-to-Market |
+| **NSCC** | National Securities Clearing Corporation |
+| **NYSE** | New York Stock Exchange |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PV** | Present Value |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **TRS** | Total Return Swap |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **VM** | Variation Margin |
+<!-- abbreviations-used:end -->

@@ -693,3 +693,44 @@ Fixed leg பெருசா இருக்கறதால, இந்த paymen
 **8. இல்ல — ஒரே Underlier இருக்கறது economic size பத்தி எதுவும் சொல்லாது. Notional "இந்த trade எவ்வளவு பெருசு"-ங்கறதுக்குப் பதில் (CAD 50,000,000 vs. CAD 500,000,000 — ஒவ்வொரு period-லயும் cash flows 10 மடங்கு வித்தியாசம்); Underlier "floating leg எதுக்கு எதிரா reset ஆகுது"-ங்கறதுக்குப் பதில் (CORRA, ரெண்டு trades-லயும் ஒரே மாதிரி).**
 
 ரெண்டு trades ஒரே Underlier-ஐ share பண்ணியும் size-ல ரொம்ப வேறுபடலாம்; அதே மாதிரி ஒரே Notional இருக்கற ரெண்டு trades முற்றிலும் வேற Underliers-ஐ reference பண்ணலாம் (உதா., ஒரு CAD 100,000,000 swap CORRA-க்கு எதிரா, இன்னொரு CAD 100,000,000 swap முற்றிலும் வேற rate-க்கு எதிரா) — இந்த ரெண்டு fields-உம் cash-flow கணக்குக்கு சுதந்திரமான inputs; ஒரே விஷயத்தை விவரிக்கற ரெண்டு வழிகள் இல்ல. Section 8-ல Underlier callout தெளிவா வரைஞ்ச வித்தியாசம் இதுதான்.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **APR** | Annual Percentage Rate |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CDOR** | Canadian Dollar Offered Rate |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSD** | Central Securities Depository |
+| **DTC** | Depository Trust Company |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EUR** | Euro (ISO 4217) |
+| **FX** | Foreign Exchange |
+| **ICE** | Intercontinental Exchange |
+| **IR** | Interest Rate |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **LIBOR** | London Interbank Offered Rate |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MTM** | Mark-to-Market |
+| **NASDAQ** | National Association of Securities Dealers Automated Quotations |
+| **NYSE** | New York Stock Exchange |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PV01** | Present Value of a 01 (one basis point) |
+| **SOFR** | Secured Overnight Financing Rate |
+| **SONIA** | Sterling Overnight Index Average |
+| **€STR** | Euro Short-Term Rate |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **USD** | US Dollar (ISO 4217) |
+| **YTM** | Yield to Maturity |
+<!-- abbreviations-used:end -->

@@ -415,4 +415,60 @@ Section 9's takeaway states this directly: Equity and Fixed Income both route th
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **BIS** | Bank for International Settlements |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CLS** | Continuous Linked Settlement |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DMO** | Debt Management Office (UK) |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DvP** | Delivery versus Payment |
+| **EBS** | Electronic Broking Services |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FCA** | Financial Conduct Authority |
+| **FMI** | Financial Market Infrastructure |
+| **FX** | Foreign Exchange |
+| **GTR** | Global Trade Repository (DTCC) |
+| **HKMA** | Hong Kong Monetary Authority |
+| **ICE** | Intercontinental Exchange |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **ISO** | International Organization for Standardization |
+| **JPY** | Japanese Yen (ISO 4217) |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **MI** | Multilateral Instrument (Canadian securities rule, e.g. MI 96-101) |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **NDF** | Non-Deliverable Forward |
+| **NSCC** | National Securities Clearing Corporation |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PvP** | Payment versus Payment |
+| **SEDOL** | Stock Exchange Daily Official List |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SRO** | Self-Regulatory Organization |
+| **SWIFT** | Society for Worldwide Interbank Financial Telecommunication |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

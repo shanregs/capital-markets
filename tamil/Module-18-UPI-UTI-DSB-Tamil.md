@@ -363,3 +363,52 @@ Section 6-ஓட table இதை நேரடியா சொல்லுது,
 **8. ஏன்னா அவை reporting infrastructure-ஐ பகிராத கட்டமைப்பு ரீதியா தனி ரெண்டு regimes-க்காக இருக்கு — EMIR (ஒரு UPI-ஐ விரும்புது, ஒரு Trade Repository-க்கு submit ஆகுது), MiFIR (ஒரு OTC-derivative ISIN-ஐ விரும்புது, pre/post-trade transparency-க்கு submit ஆகுது) — அதனால ஒரு MiFID-scope firm-க்கு ஒரே trade-ல ரெண்டு codes-உம் உண்மையிலயே தேவை, ஒவ்வொரு regime-ஓட சொந்த report-க்கு ஒண்ணு, நகலா இல்லாம, ரெண்டு தனி கட்டாய fields-ஆ.**
 
 Section 7-ஓட takeaway, Section 5-ஓட புள்ளியை முழு identifier stack-ஓட context-ல மறுபடி சொல்லுது: worked trade record-ல எந்த identifier-உம் உண்மையிலயே மற்றொண்ணோட தேவையற்றதில்ல, மேலோட்டமா "அதே product"ஐ விவரிக்கும் ரெண்டுகூட, ஏன்னா ஒவ்வொண்ணும் வேறு regime-ஓட சொந்த reporting pipeline-க்கு பதில் சொல்லுது.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **ANNA** | Association of National Numbering Agencies |
+| **API** | Application Programming Interface |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDOR** | Canadian Dollar Offered Rate |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CPMI** | Committee on Payments and Market Infrastructures |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **DMO** | Debt Management Office (UK) |
+| **DSB** | Derivatives Service Bureau (ANNA-DSB) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **ESMA** | European Securities and Markets Authority |
+| **FCA** | Financial Conduct Authority |
+| **FSB** | Financial Stability Board |
+| **ICE** | Intercontinental Exchange |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **ISO** | International Organization for Standardization |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **MGLD** | Margin Lending (SFTR Type of SFT) |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **OTC** | Over-the-Counter |
+| **REFIT** | Regulatory Fitness and Performance Programme (as in "EMIR REFIT") |
+| **SBSC** | Sell-Buy Back / Buy-Sell Back (SFTR Type of SFT) |
+| **SDR** | Swap Data Repository |
+| **SEC** | Securities and Exchange Commission |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SLEB** | Securities Lending / Borrowing (SFTR Type of SFT) |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->

@@ -1475,4 +1475,47 @@ Section 33's microservices decomposition and Section 34's event-fan-out diagram 
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **ASIC** | Australian Securities and Investments Commission |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **DSB** | Derivatives Service Bureau (ANNA-DSB) |
+| **EM** | Emerging Markets |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FX** | Foreign Exchange |
+| **HKMA** | Hong Kong Monetary Authority |
+| **IM** | Initial Margin |
+| **INR** | Indian Rupee (ISO 4217) |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **LEI** | Legal Entity Identifier |
+| **MAS** | Monetary Authority of Singapore |
+| **MTA** | Minimum Transfer Amount |
+| **MTM** | Mark-to-Market |
+| **NDF** | Non-Deliverable Forward |
+| **NFC** | Non-Financial Counterparty (EMIR; NFC+ / NFC- = above / below the clearing threshold) |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PV** | Present Value |
+| **RBI** | Reserve Bank of India |
+| **RDP** | Regulatory Data Platform |
+| **SOFR** | Secured Overnight Financing Rate |
+| **SONIA** | Sterling Overnight Index Average |
+| **SSI** | Standard Settlement Instructions |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **VM** | Variation Margin |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

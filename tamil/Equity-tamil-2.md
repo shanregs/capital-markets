@@ -1453,3 +1453,49 @@ Regulatory Reporting
 ```
 
 இந்த mental model தான் **Equity → Trade → Lifecycle → Position → Valuation → Regulatory Reporting** அனைத்தையும் ஒன்றாக இணைக்கிறது.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Page-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த page-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **ATS** | Alternative Trading System |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CNS** | Continuous Net Settlement |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DTC** | Depository Trust Company |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EMS** | Execution Management System |
+| **FCA** | Financial Conduct Authority |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **NASDAQ** | National Association of Securities Dealers Automated Quotations |
+| **NSCC** | National Securities Clearing Corporation |
+| **NYSE** | New York Stock Exchange |
+| **OCC** | Options Clearing Corporation |
+| **OMS** | Order Management System |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **RDP** | Regulatory Data Platform |
+| **S&P** | Standard & Poor's |
+| **SEDOL** | Stock Exchange Daily Official List |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **TRS** | Total Return Swap |
+| **TSX** | Toronto Stock Exchange |
+| **UMIR** | Universal Market Integrity Rules |
+| **USD** | US Dollar (ISO 4217) |
+<!-- abbreviations-used:end -->

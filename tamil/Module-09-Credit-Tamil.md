@@ -443,3 +443,51 @@ Section 7-ஓட takeaway இந்த முடிவை வெளிப்ப�
 **8. ஏன்னா Section 7 ஏற்கனவே Northstar Resources Inc. CDS-ஐ bespoke, illiquid single-name trade ஆ, BILATERAL-ஆவே இருக்கும்னு வகைப்படுத்திடுச்சு — Section 9-ஓட table-ல ICE Clear Credit-ஓட பங்கு குறிப்பா சந்தையோட standardized CDS Index / liquid single-name துண்டுக்கு எல்லை வகுக்கப்பட்டிருக்கு; இந்த குறிப்பிட்ட trade அதில சேராது.**
 
 Section 9-ஓட takeaway இதை நேரடியா சொல்லுது: trade-ஓட சொந்த Section 7 வகைப்பாடு எந்த Back Office system அதை உண்மையில தொடுதுன்னு தீர்மானிக்குது — DTCC-ஓட TIW எப்படியும் அதன் lifecycle-ஐ பதிவு பண்ணும், ஆனா ICE Clear Credit உண்மையிலயே centrally cleared ஆன trades-க்கு மட்டும்தான் படத்துல நுழையுது; Northstar Resources Inc. trade வடிவமைப்பிலேயே அப்படியில்ல.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **bps** | Basis Points |
+| **CCP** | Central Counterparty |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDX** | Credit Default Swap Index (Markit CDX) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **DMO** | Debt Management Office (UK) |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FCA** | Financial Conduct Authority |
+| **FX** | Foreign Exchange |
+| **GTR** | Global Trade Repository (DTCC) |
+| **HKMA** | Hong Kong Monetary Authority |
+| **ICE** | Intercontinental Exchange |
+| **IR** | Interest Rate |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **ISIN** | International Securities Identification Number |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTM** | Mark-to-Market |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **SEC** | Securities and Exchange Commission |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SOFR** | Secured Overnight Financing Rate |
+| **SRO** | Self-Regulatory Organization |
+| **TIW** | Trade Information Warehouse |
+| **TR** | Trade Repository |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->

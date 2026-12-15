@@ -380,4 +380,64 @@ Section 9's takeaway states this directly, tying back to Section 8's observation
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CHAPS** | Clearing House Automated Payment System |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CTD** | Cheapest to Deliver |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DMA** | Direct Market Access |
+| **DMO** | Debt Management Office (UK) |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EMS** | Execution Management System |
+| **EUR** | Euro (ISO 4217) |
+| **FCA** | Financial Conduct Authority |
+| **FMI** | Financial Market Infrastructure |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **HKEX** | Hong Kong Exchanges and Clearing |
+| **HKMA** | Hong Kong Monetary Authority |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **LVTS** | Large Value Transfer System |
+| **MI** | Multilateral Instrument (Canadian securities rule, e.g. MI 96-101) |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MX** | Montréal Exchange |
+| **OCC** | Options Clearing Corporation |
+| **OMS** | Order Management System |
+| **OTC** | Over-the-Counter |
+| **S&P** | Standard & Poor's |
+| **SEC** | Securities and Exchange Commission |
+| **SFC** | Securities and Futures Commission (Hong Kong) |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SPAN** | Standard Portfolio Analysis of Risk |
+| **SRO** | Self-Regulatory Organization |
+| **SXF** | S&P/TSX 60 Index Standard Futures |
+| **TMX** | TMX Group |
+| **TR** | Trade Repository |
+| **TSX** | Toronto Stock Exchange |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **WTI** | West Texas Intermediate |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

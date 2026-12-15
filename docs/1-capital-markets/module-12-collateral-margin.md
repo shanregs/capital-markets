@@ -320,4 +320,43 @@ Section 04 states this concretely: a firm using tri-party custody needs to integ
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **AANA** | Average Aggregate Notional Amount |
+| **BCBS** | Basel Committee on Banking Supervision |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **CSDR** | Central Securities Depositories Regulation |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FX** | Foreign Exchange |
+| **HQLA** | High-Quality Liquid Assets |
+| **IM** | Initial Margin |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IPV** | Independent Price Verification |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **LCR** | Liquidity Coverage Ratio |
+| **LEI** | Legal Entity Identifier |
+| **MTA** | Minimum Transfer Amount |
+| **MTM** | Mark-to-Market |
+| **OTC** | Over-the-Counter |
+| **PFE** | Potential Future Exposure |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SIMM** | Standard Initial Margin Model (ISDA) |
+| **UMR** | Uncleared Margin Rules |
+| **VM** | Variation Margin |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

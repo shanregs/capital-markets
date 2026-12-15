@@ -485,4 +485,51 @@ Section 11's "trade-level reporting vs. position-level reporting" diagram, reusi
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **DTC** | Depository Trust Company |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EOD** | End of Day |
+| **ESMA** | European Securities and Markets Authority |
+| **FX** | Foreign Exchange |
+| **GBP** | Pound Sterling (ISO 4217) |
+| **GTR** | Global Trade Repository (DTCC) |
+| **ICE** | Intercontinental Exchange |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MTM** | Mark-to-Market |
+| **NGX** | Natural Gas Exchange |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **RTS** | Regulatory Technical Standards |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **VaR** | Value at Risk |
+| **VM** | Variation Margin |
+| **WTI** | West Texas Intermediate |
+| **YTM** | Yield to Maturity |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

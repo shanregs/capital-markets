@@ -238,3 +238,32 @@ Desire for stock exposure without ownership → Equity TRS → Synthetic return,
 ```
 
 This is the equity-market analogue of everything this series has already shown: a derivative transforms one kind of risk (here, "I want stock exposure without buying stock") into a new shape — exactly like an IRS transforms floating-rate risk, or an FX Forward transforms FX timing risk.
+
+---
+
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Example
+
+Every abbreviation that appears in this example, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../docs/1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FX** | Foreign Exchange |
+| **IM** | Initial Margin |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTM** | Mark-to-Market |
+| **OTC** | Over-the-Counter |
+| **SOFR** | Secured Overnight Financing Rate |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **TRS** | Total Return Swap |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **VM** | Variation Margin |
+<!-- abbreviations-used:end -->

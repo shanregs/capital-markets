@@ -532,3 +532,47 @@ Section 8-ஓட worked example நாலையும் வெளிப்ப�
 **6. இல்ல — MiFIR transaction reports ஒருபோதும் ஒன்றுக்கொன்று எதிரா pair ஆகாது, reconcile ஆகாது; ஒரு EMIR Trade Repository ரெண்டு counterparties-ஓட reports-ஐ பகிரப்பட்ட UTI-ல pair பண்றது போல இல்ல. இது முக்கியம், ஏன்னா ஒவ்வொரு firm-ஓட report-உம் தன்னளவுலயே சரியாவும் முழுமையாவும் இருக்கணும் — Bank Of Toronto-ஓட, Goldman Sachs-ஓட சுயாதீன reports இடையிலான field-நிலை முரண்பாட்டை, Module 14 §3-ஓட EMIR pairing/reconciliation process செய்யற மாதிரி, பிடிக்கும் regulator-பக்க cross-check இல்ல.**
 
 Section 4-ஓட takeaway இதை நேரடியா சொல்லுது: "Module 14 §3-ஓட EMIR pairing செய்யற மாதிரி field-நிலை தவறை பிடிக்க reconciliation process இல்ல" — MiFIR-ஓட ஒரு-firm-ஒரு-பக்க reporting model-ஓட வடிவமைப்பு விளைவு, EMIR-ஓட உண்மையிலயே dual-sided, UTI-ல matched model இல்ல.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **ANNA** | Association of National Numbering Agencies |
+| **APA** | Approved Publication Arrangement |
+| **CFI** | Classification of Financial Instruments (ISO 10962) |
+| **COBS** | Conduct of Business Sourcebook |
+| **DMO** | Debt Management Office (UK) |
+| **DSB** | Derivatives Service Bureau (ANNA-DSB) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **ESMA** | European Securities and Markets Authority |
+| **EUR** | Euro (ISO 4217) |
+| **FC** | Financial Counterparty (EMIR) |
+| **FCA** | Financial Conduct Authority |
+| **FIRDS** | Financial Instruments Reference Data System |
+| **ISIN** | International Securities Identification Number |
+| **LEI** | Legal Entity Identifier |
+| **LIS** | Large in Scale |
+| **MAR** | Market Abuse Regulation |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTF** | Multilateral Trading Facility |
+| **NCA** | National Competent Authority (in UK DMO auctions: Non-Competitive Allotment) |
+| **NFC** | Non-Financial Counterparty (EMIR; NFC+ / NFC- = above / below the clearing threshold) |
+| **OTC** | Over-the-Counter |
+| **OTF** | Organised Trading Facility |
+| **RM** | Regulated Market |
+| **RTS** | Regulatory Technical Standards |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SI** | Systematic Internaliser |
+| **SMS** | Standard Market Size |
+| **STO** | Share Trading Obligation (MiFIR Art. 23) |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **UPI** | Unique Product Identifier |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **XOFF** | Off-exchange (MIC-style venue code for OTC trades) |
+<!-- abbreviations-used:end -->

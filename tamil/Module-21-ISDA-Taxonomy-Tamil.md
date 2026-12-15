@@ -353,3 +353,52 @@ Section 7-ஓட diagram, takeaway இதை நேரடியா சொல்�
 **8. Product record-ல, Trade record-ல இல்ல — trades ஒரு ஏற்கனவே இருக்கற product template-ஐ தேர்ந்தெடுத்து அதன் taxonomy path-ஐ reference மூலம் inherit பண்ணுது; trade-குறிப்பான fields (notional, counterparty, rate) அதை ஒருபோதும் பாதிக்காது. இது operational ரீதியா முக்கியம், ஏன்னா ஒரே product வடிவத்தை வெவ்வேறு trades-ல வெவ்வேறு taxonomy paths-ஐ சுமக்க அனுமதிக்கும் system-ல data-integrity bug இருக்கு; மேலும் புது-product onboarding (ஒரு புது taxonomy classification-ஐ உருவாக்கறது) ஒவ்வொரு trade-க்கும் ஒரு தடவை இல்லாம, ஒவ்வொரு product வடிவத்துக்கும் ஒரு தடவை நடக்கும், தனியான, நிர்வகிக்கப்பட்ட நிகழ்வு.**
 
 Section 8-ஓட product-master diagram, takeaway ரெண்டும் இதை நேரடியா சொல்லுது, [Module 2](../docs/1-capital-markets/module-02-hierarchy.html) §1-ஓட அசல் புள்ளியோட இணைத்து: product-defining attributes hierarchy-ஓட Product layer-ல இருக்கு, Trade layer-ல இல்ல.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **ANNA** | Association of National Numbering Agencies |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDE** | Critical Data Elements (CPMI-IOSCO) |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDX** | Credit Default Swap Index (Markit CDX) |
+| **CFI** | Classification of Financial Instruments (ISO 10962) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CPMI** | Committee on Payments and Market Infrastructures |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DMO** | Debt Management Office (UK) |
+| **DSB** | Derivatives Service Bureau (ANNA-DSB) |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **EMIR** | European Market Infrastructure Regulation |
+| **ESMA** | European Securities and Markets Authority |
+| **FpML** | Financial products Markup Language |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **ISIN** | International Securities Identification Number |
+| **ISO** | International Organization for Standardization |
+| **LCH** | London Clearing House (LCH Group) |
+| **MAT** | Made Available to Trade |
+| **NDF** | Non-Deliverable Forward |
+| **OTC** | Over-the-Counter |
+| **REFIT** | Regulatory Fitness and Performance Programme (as in "EMIR REFIT") |
+| **SDR** | Swap Data Repository |
+| **SEF** | Swap Execution Facility |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **TRS** | Total Return Swap |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **XML** | Extensible Markup Language |
+<!-- abbreviations-used:end -->

@@ -370,3 +370,38 @@ Net Amount = Fixed Accrual − Floating Accrual, அதனால மிகப்
 **4. Cross-Currency Swap என்பது notional உண்மையிலயே பரிமாறப்படும் Rates-family product — ஆரம்பத்துலயும் maturity-லயும், ரெண்டு வேறு currencies-ல, ஏன்னா ஒரு cross-currency swap-ஓட முழு நோக்கமே ஒரு currency-ல ஒரு principal தொகையை, மற்றொண்ணுல சமமான principal-க்கு மாத்தறது; ஒவ்வொரு தரப்பும் அப்புறம் தான் இப்போ வெச்சிருக்கற currency மேல வட்டி கொடுக்குது. ஒரு plain single-currency IRS-க்கு notional-ஐ பரிமாறவே தேவையில்ல, ஏன்னா ரெண்டு legs-ஓட cash flows-உம் ஏற்கனவே ஒரே currency-ல (இங்க CAD) denominate ஆகியிருக்கு — வட்டியை net பண்ணினா போதும், principal-ஐ பரிமாற வேண்டிய currency-conversion நோக்கமே முதல்லயே இல்ல.**
 
 Cross-Currency Swap [Module 8](../docs/1-capital-markets/module-08-rates.html)-ஓட ஐந்து-product Interest Rate taxonomy-க்கு வெளியே உட்காருது (அது பொதுவா தன் சொந்த FX/Rates-hybrid product-ஆ model பண்ணப்படுது) — இங்க குறிப்பா flag பண்ணப்படுறது, "notional ஒருபோதும் settle ஆகாது" (Section 1; [Module 1](../docs/1-capital-markets/module-01-fundamentals.html) §8) என்பது *இந்த* module-ஓட ஐந்து products பத்தின விதி, Notional field உள்ள ஒவ்வொரு derivative பத்தின முழுமையான விதி இல்லை என்பதால.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **ANNA** | Association of National Numbering Agencies |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDOR** | Canadian Dollar Offered Rate |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **DMO** | Debt Management Office (UK) |
+| **DSB** | Derivatives Service Bureau (ANNA-DSB) |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FRA** | Forward Rate Agreement |
+| **FX** | Foreign Exchange |
+| **IRS** | Interest Rate Swap |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **LIBOR** | London Interbank Offered Rate |
+| **OIS** | Overnight Index Swap |
+| **RFR** | Risk-Free Rate |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SOFR** | Secured Overnight Financing Rate |
+| **SONIA** | Sterling Overnight Index Average |
+| **€STR** | Euro Short-Term Rate |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **UPI** | Unique Product Identifier |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+<!-- abbreviations-used:end -->

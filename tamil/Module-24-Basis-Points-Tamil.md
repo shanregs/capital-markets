@@ -436,3 +436,44 @@ Section 8-ஓட ரெண்டு-கேள்வி பிரிவும்,
 **9. "Exposure-ஓட ஒரு-basis-point உணர்திறன், நகர்ந்த basis points எண்ணிக்கையால பெருக்கப்பட்டது" — bond-க்கு DV01 × நகர்ந்த bps, swap-க்கு Swap DV01 × நகர்ந்த bps, CDS-க்கு Spread DV01 × நகர்ந்த bps. குறி வழக்கமும் எந்த குறிப்பிட்ட உணர்திறன் அளவு பொருந்துதுங்கறதும் மட்டும் வேறுபடுது; மூணுக்கும் கணித வடிவம் ஒரே மாதிரி.**
 
 Section 9-ஓட "அதே வடிவம், மூணு முறை" diagram இந்த formula-வை மூன்று asset classes-க்கும் பக்கம்-பக்கமா வெளிப்படையா சொல்லுது.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **BoE** | Bank of England |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CS01** | Credit Spread 01 |
+| **DCF** | Discounted Cash Flow |
+| **DV01** | Dollar Value of a 01 (one basis point) |
+| **ECB** | European Central Bank |
+| **EMIR** | European Market Infrastructure Regulation |
+| **ESMA** | European Securities and Markets Authority |
+| **ETF** | Exchange-Traded Fund |
+| **FOMC** | Federal Open Market Committee |
+| **FX** | Foreign Exchange |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **JPY** | Japanese Yen (ISO 4217) |
+| **MER** | Management Expense Ratio |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTM** | Mark-to-Market |
+| **OTC** | Over-the-Counter |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SOFR** | Secured Overnight Financing Rate |
+| **SONIA** | Sterling Overnight Index Average |
+| **€STR** | Euro Short-Term Rate |
+| **USD** | US Dollar (ISO 4217) |
+| **YTM** | Yield to Maturity |
+<!-- abbreviations-used:end -->

@@ -177,3 +177,33 @@ Desire for real commodity ownership → Physical Trade → Real delivery, real s
 ```
 
 Physical Commodity sits at the "Cash" end of the commodity product family, exactly parallel to how Cash Equity sits at the "Cash" end of the equity product family — everything else in [Module 7](../docs/1-capital-markets/module-07-commodities.md) (Future, Option, Swap) is a derivative built on top of this same underlying good.
+
+---
+
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Example
+
+Every abbreviation that appears in this example, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](../docs/1-capital-markets/abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CSD** | Central Securities Depository |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DCF** | Discounted Cash Flow |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **ISIN** | International Securities Identification Number |
+| **ISO** | International Organization for Standardization |
+| **LEI** | Legal Entity Identifier |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTM** | Mark-to-Market |
+| **P&L** | Profit and Loss |
+| **SEDOL** | Stock Exchange Daily Official List |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **XAU** | Gold, one troy ounce (ISO 4217 commodity code) |
+<!-- abbreviations-used:end -->

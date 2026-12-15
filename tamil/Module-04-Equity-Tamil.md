@@ -488,3 +488,69 @@ Section 8-ஓட table இந்த scenario-வை SFTR உள்ளடக்�
 **8. இல்ல — plain cash equity trade Trade Repository-க்கே போகாது; TR reporting OTC-derivatives-க்கு மட்டுமான mechanism. அதுக்குப் பதிலா, trade ரெண்டு தனி Canadian mechanisms வழியா பிடிக்கப்பட்டு settle ஆகுது: (1) CIRO-ஓட UMIR-சார்ந்த market surveillance, (2) CDS-ல CDSX-ஓட Continuous Net Settlement (CNS) process.**
 
 Section 9-ஓட table இதை நேரடியா சொல்லுது; [Module 2](../docs/1-capital-markets/module-02-hierarchy.html) §7, [Module 14](../docs/2-reporting/module-14-regulatory-reporting.html) §1-ஓட, TR reporting OTC derivatives-க்கு மட்டுமே என்ற கருத்துடன் இணையுது. Trade நடந்த venue-ல இருந்து execution data-வை CIRO conduct/surveillance நோக்கத்துக்காக எடுத்துக்கும்; CDSX trade-ஐ DvP-ஆ, T+1-ல net பண்ணி settle பண்ணும்; Bank of Canada CDSX-ஐ designated Financial Market Infrastructure-ஆ முறைமை மேற்பார்வை செய்யும்.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **ATS** | Alternative Trading System |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CNS** | Continuous Net Settlement |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **CTM** | Central Trade Manager (DTCC) |
+| **CUSIP** | Committee on Uniform Securities Identification Procedures |
+| **DMO** | Debt Management Office (UK) |
+| **DTC** | Depository Trust Company |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EMS** | Execution Management System |
+| **FCA** | Financial Conduct Authority |
+| **FIX** | Financial Information eXchange (protocol) |
+| **FMI** | Financial Market Infrastructure |
+| **FX** | Foreign Exchange |
+| **HKMA** | Hong Kong Monetary Authority |
+| **IRS** | Interest Rate Swap |
+| **ISIN** | International Securities Identification Number |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **LSE** | London Stock Exchange |
+| **LVTS** | Large Value Transfer System |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **NASDAQ** | National Association of Securities Dealers Automated Quotations |
+| **NSCC** | National Securities Clearing Corporation |
+| **NYSE** | New York Stock Exchange |
+| **OCC** | Options Clearing Corporation |
+| **OMS** | Order Management System |
+| **OSC** | Ontario Securities Commission |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **PLC** | Public Limited Company |
+| **S&P** | Standard & Poor's |
+| **SEC** | Securities and Exchange Commission |
+| **SEDOL** | Stock Exchange Daily Official List |
+| **SFC** | Securities and Futures Commission (Hong Kong) |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SRO** | Self-Regulatory Organization |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **TMX** | TMX Group |
+| **TR** | Trade Repository |
+| **TSX** | Toronto Stock Exchange |
+| **UMIR** | Universal Market Integrity Rules |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+<!-- abbreviations-used:end -->

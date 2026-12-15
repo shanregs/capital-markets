@@ -315,4 +315,45 @@ Section 07's takeaway makes this the central argument for Golden Source architec
 
 ---
 
+<!-- abbreviations-used:start -->
+## Abbreviations Used in This Module
+
+Every abbreviation that appears in this module, expanded. For what each one means and which module teaches the concept, see the [Abbreviations Glossary](./abbreviations.md).
+
+| Abbreviation | Full Form |
+|---|---|
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CPMI** | Committee on Payments and Market Infrastructures |
+| **CSD** | Central Securities Depository |
+| **CVA** | Credit Valuation Adjustment |
+| **DTC** | Depository Trust Company |
+| **DvP** | Delivery versus Payment |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FCA** | Financial Conduct Authority |
+| **GLEIF** | Global Legal Entity Identifier Foundation |
+| **ICE** | Intercontinental Exchange |
+| **IOSCO** | International Organization of Securities Commissions |
+| **IRS** | Interest Rate Swap |
+| **LCH** | London Clearing House (LCH Group) |
+| **LEI** | Legal Entity Identifier |
+| **LOU** | Local Operating Unit |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTM** | Mark-to-Market |
+| **NSCC** | National Securities Clearing Corporation |
+| **OCC** | Options Clearing Corporation |
+| **OTC** | Over-the-Counter |
+| **SEC** | Securities and Exchange Commission |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+<!-- abbreviations-used:end -->
+
+---
+
 [← Back to Index](../../index.md)

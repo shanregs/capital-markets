@@ -587,3 +587,87 @@ Section 12-ஓட worked example, [Module 1](../docs/1-capital-markets/module-01
 **9. United States, SEC Rule 10c-1a வழியா — reports-ஐ FINRA-வின் SLATE (Securities Lending and Transparency Engine) சேகரிக்குது.**
 
 Section 12-ஓட country-equivalents table இதை வெளிப்படையா சுட்டுது: SFTR (EU), UK SFTR ரெண்டும் முழு SFT product family-யையும் — repo, reverse repo, buy-sell back, securities/commodities lending, margin lending — கவர் பண்ணுது; US விதி வேண்டுமென்றே securities lending-க்கு மட்டும் வரையறுக்கப்பட்டு, repo, buy-sell back transactions-ஐ SLATE-ன் சேகரிப்புக்கு வெளியே விடுது. Canada-வுக்கு (table குறிப்பிடுவது போல) எந்த scope-லயும் தனி regime இன்னும் இல்ல.
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Page-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த page-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **AMF** | Autorité des marchés financiers |
+| **bps** | Basis Points |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CCP** | Central Counterparty |
+| **CDCC** | Canadian Derivatives Clearing Corporation |
+| **CDS** | Credit Default Swap (in Canadian settlement context: CDS Clearing and Depository Services, Canada's CSD) |
+| **CDSX** | CDS Clearing and Depository Services' settlement system |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CHAPS** | Clearing House Automated Payment System |
+| **CIRO** | Canadian Investment Regulatory Organization |
+| **CME** | Chicago Mercantile Exchange (CME Group) |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **CSD** | Central Securities Depository |
+| **CSSF** | Commission de Surveillance du Secteur Financier |
+| **CTM** | Central Trade Manager (DTCC) |
+| **DTC** | Depository Trust Company |
+| **DTCC** | Depository Trust & Clearing Corporation |
+| **DvP** | Delivery versus Payment |
+| **EBA** | European Banking Authority |
+| **ECB** | European Central Bank |
+| **EMIR** | European Market Infrastructure Regulation |
+| **EMS** | Execution Management System |
+| **ESMA** | European Securities and Markets Authority |
+| **EUR** | Euro (ISO 4217) |
+| **FCA** | Financial Conduct Authority |
+| **FCM** | Futures Commission Merchant |
+| **FICC** | Fixed Income Clearing Corporation |
+| **FINRA** | Financial Industry Regulatory Authority |
+| **FIX** | Financial Information eXchange (protocol) |
+| **FMI** | Financial Market Infrastructure |
+| **FpML** | Financial products Markup Language |
+| **FX** | Foreign Exchange |
+| **GBP** | Pound Sterling (ISO 4217) |
+| **GTR** | Global Trade Repository (DTCC) |
+| **ICE** | Intercontinental Exchange |
+| **ICSD** | International Central Securities Depository |
+| **IIROC** | Investment Industry Regulatory Organization of Canada |
+| **IRS** | Interest Rate Swap |
+| **ISO** | International Organization for Standardization |
+| **LCH** | London Clearing House (LCH Group) |
+| **LSE** | London Stock Exchange |
+| **LSEG** | London Stock Exchange Group |
+| **LVTS** | Large Value Transfer System |
+| **MFDA** | Mutual Fund Dealers Association of Canada |
+| **MiFID** | Markets in Financial Instruments Directive |
+| **MiFIR** | Markets in Financial Instruments Regulation |
+| **MTM** | Mark-to-Market |
+| **MX** | Montréal Exchange |
+| **NASDAQ** | National Association of Securities Dealers Automated Quotations |
+| **NCA** | National Competent Authority (in UK DMO auctions: Non-Competitive Allotment) |
+| **NSCC** | National Securities Clearing Corporation |
+| **OCC** | Options Clearing Corporation |
+| **OMS** | Order Management System |
+| **OSC** | Ontario Securities Commission |
+| **OSFI** | Office of the Superintendent of Financial Institutions |
+| **OTC** | Over-the-Counter |
+| **PLC** | Public Limited Company |
+| **PRA** | Prudential Regulation Authority |
+| **S&P** | Standard & Poor's |
+| **SDR** | Swap Data Repository |
+| **SEC** | Securities and Exchange Commission |
+| **SFT** | Securities Financing Transaction |
+| **SFTR** | Securities Financing Transactions Regulation |
+| **SRO** | Self-Regulatory Organization |
+| **SSM** | Single Supervisory Mechanism |
+| **SWIFT** | Society for Worldwide Interbank Financial Telecommunication |
+| **T+n** | Trade Date plus n business days (T+0, T+1, T+2 …) |
+| **T2S** | TARGET2-Securities |
+| **TARGET2** | Trans-European Automated Real-time Gross settlement Express Transfer system |
+| **TMX** | TMX Group |
+| **TR** | Trade Repository |
+| **TSX** | Toronto Stock Exchange |
+| **USD** | US Dollar (ISO 4217) |
+<!-- abbreviations-used:end -->

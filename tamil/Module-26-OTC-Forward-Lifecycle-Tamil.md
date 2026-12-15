@@ -1503,3 +1503,49 @@ Section 33-ஓட microservices decomposition-உம் Section 34-ஓட event-
 **7. UPI, இந்த trade பொருந்தும் குறிப்பிட்ட வெளியிடப்பட்ட product-reference-data record எது என்பதை மட்டும் அடையாளம் காட்டுது (DSB-ல இருந்து பெறப்படும் அல்லது கோரப்படும் 12-character code) — classification structure-ஐ தானே சொல்லாது. ISDA Taxonomy Path (`Foreign Exchange / Forward / Deliverable / Forward`) என்பது UPI-ஓட reference data கட்டப்பட்ட மனிதர் படிக்கக்கூடிய classification — ஒரு downstream system அல்லது வாசகருக்கு lookup இல்லாமலே asset class, base product, sub-product, transaction type என்னன்னு உடனே சொல்லுது.**
 
 [Module 21](../docs/2-reporting/module-21-isda-product-taxonomy-deep-dive.html) §5 இதே வம்சாவளியை சொல்லுது — taxonomy "grammar", UPI reference data அதிலிருந்து கட்டப்பட்ட "dictionary".
+
+---
+
+<!-- abbreviations-used:start -->
+## இந்த Module-ல வர்ற Abbreviations — முழு வடிவம் (Full Forms)
+
+இந்த module-ல வர்ற ஒவ்வொரு abbreviation-உம் அதோட முழு வடிவமும் கீழே இருக்கு. ஒவ்வொண்ணும் என்ன அர்த்தம், எந்த module-ல கத்துக்கலாம்னு தெரிஞ்சுக்க [Abbreviations Glossary](./Abbreviations-Glossary-Tamil.md)-ஐ பாருங்க.
+
+| Abbreviation | Full Form (முழு வடிவம்) |
+|---|---|
+| **ASIC** | Australian Securities and Investments Commission |
+| **CAD** | Canadian Dollar (ISO 4217) |
+| **CFTC** | Commodity Futures Trading Commission |
+| **CLS** | Continuous Linked Settlement |
+| **CORRA** | Canadian Overnight Repo Rate Average |
+| **CSA** | Credit Support Annex (ISDA) — or, in a Canadian regulatory context, Canadian Securities Administrators |
+| **DSB** | Derivatives Service Bureau (ANNA-DSB) |
+| **EM** | Emerging Markets |
+| **EMIR** | European Market Infrastructure Regulation |
+| **FX** | Foreign Exchange |
+| **HKMA** | Hong Kong Monetary Authority |
+| **IM** | Initial Margin |
+| **INR** | Indian Rupee (ISO 4217) |
+| **IRS** | Interest Rate Swap |
+| **ISDA** | International Swaps and Derivatives Association |
+| **LEI** | Legal Entity Identifier |
+| **MAS** | Monetary Authority of Singapore |
+| **MTA** | Minimum Transfer Amount |
+| **MTM** | Mark-to-Market |
+| **NDF** | Non-Deliverable Forward |
+| **NFC** | Non-Financial Counterparty (EMIR; NFC+ / NFC- = above / below the clearing threshold) |
+| **OTC** | Over-the-Counter |
+| **P&L** | Profit and Loss |
+| **POJO** | Plain Old Java Object |
+| **PV** | Present Value |
+| **RBI** | Reserve Bank of India |
+| **RDP** | Regulatory Data Platform |
+| **SOFR** | Secured Overnight Financing Rate |
+| **SONIA** | Sterling Overnight Index Average |
+| **SSI** | Standard Settlement Instructions |
+| **UPI** | Unique Product Identifier |
+| **USD** | US Dollar (ISO 4217) |
+| **UTI** | Unique Trade Identifier (Unique Transaction Identifier) |
+| **VALU** | Valuation update (report action type) |
+| **VM** | Variation Margin |
+<!-- abbreviations-used:end -->
